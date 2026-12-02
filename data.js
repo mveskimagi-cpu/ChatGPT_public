@@ -19597,9 +19597,9 @@ window.PORTFOLIO_DATA = {
       "code": "credit_balance_exhausted",
       "role": "QUANT_MACRO",
       "firstBlockedAt": "2026-10-06T18:09:06Z",
-      "lastFailedAt": "2026-11-25T16:04:39.381Z",
-      "nextProbeAt": "2026-11-25T22:04:39.381Z",
-      "failedProbes": 16,
+      "lastFailedAt": "2026-12-02T17:51:23.704Z",
+      "nextProbeAt": "2026-12-02T23:51:23.704Z",
+      "failedProbes": 17,
       "observedFailedRuns": 33,
       "initializedFromObservedError": true,
       "sourceRun": "https://github.com/mveskimagi-cpu/ChatGPT_public/actions/runs/37565300085",
@@ -20161,7 +20161,7 @@ window.PORTFOLIO_DATA = {
           "openingMicroUsd": 0,
           "spentMicroUsd": 0,
           "uncertainMicroUsd": 0,
-          "requestCount": 0,
+          "requestCount": 1,
           "inputTokens": 0,
           "outputTokens": 0,
           "cachedTokens": 0,
@@ -20175,11 +20175,12 @@ window.PORTFOLIO_DATA = {
             "2026-12-02": {
               "spentMicroUsd": 0,
               "uncertainMicroUsd": 0,
-              "requestCount": 0
+              "requestCount": 1
             }
           },
-          "pending": {
-            "b9592ef7-9614-4e75-8bf1-8bb62c797457": {
+          "pending": {},
+          "recent": [
+            {
               "id": "b9592ef7-9614-4e75-8bf1-8bb62c797457",
               "role": "QUANT_MACRO",
               "model": "gpt-6-luna",
@@ -20188,10 +20189,13 @@ window.PORTFOLIO_DATA = {
               "maxMicroUsd": 1188,
               "day": "2026-12-02",
               "month": "2026-12",
-              "at": "2026-12-02T17:51:20.615Z"
+              "at": "2026-12-02T17:51:20.615Z",
+              "chargeMicroUsd": 0,
+              "status": "METERED",
+              "responseId": null,
+              "usage": null
             }
-          },
-          "recent": []
+          ]
         }
       }
     },
@@ -20206,7 +20210,8 @@ window.PORTFOLIO_DATA = {
       },
       "fxUsdPerEur": 1.0843634605407715,
       "fxAt": "2026-12-02T17:50:29.000Z",
-      "decisionStatus": "IDLE"
+      "decisionStatus": "BLOCKED_QUOTA",
+      "reason": "OPENAI_QUOTA_BLOCKED"
     }
   }
 };
