@@ -7,7 +7,7 @@ window.PORTFOLIO_DATA = {
     },
     "title": "€1000 Quant Challenge",
     "currency": "EUR",
-    "asOf": "2026-12-05 18:19 UTC",
+    "asOf": "2026-12-06 00:23 UTC",
     "lastTrade": "2026-10-06 16:57 UTC",
     "marketSource": "NVDA paper SELL: Google Finance last trade $230.55 at 2026-09-30 10:51:23 GMT-4 (17:51:23 Europe/Tallinn), after a $232.37 intraday high. EUR/USD 1.1358 USD per EUR from Investing.com real-time 1.1357/1.1359 bid/ask midpoint, raw time 11:04:37. See trade.execution and strategyState.latestReview.",
     "note": "Paper trading only — no real money is traded."
@@ -968,6 +968,10 @@ window.PORTFOLIO_DATA = {
     },
     {
       "date": "2026-12-05 18:19",
+      "value": 828.7
+    },
+    {
+      "date": "2026-12-06 00:23",
       "value": 828.7
     }
   ],
@@ -20785,6 +20789,11 @@ window.PORTFOLIO_DATA = {
               "spentMicroUsd": 0,
               "uncertainMicroUsd": 0,
               "requestCount": 0
+            },
+            "2026-12-06": {
+              "spentMicroUsd": 0,
+              "uncertainMicroUsd": 0,
+              "requestCount": 0
             }
           },
           "pending": {},
@@ -20839,7 +20848,7 @@ window.PORTFOLIO_DATA = {
       }
     },
     "monitor": {
-      "lastRunAt": "2026-12-05T18:19:07.586Z",
+      "lastRunAt": "2026-12-06T00:23:34.676Z",
       "status": "OK",
       "priceTimes": {
         "ON": "2026-12-04T21:00:00.000Z",
