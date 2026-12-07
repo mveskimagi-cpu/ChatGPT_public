@@ -19309,7 +19309,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0,
               "h4": 0,
-              "d1": 17.932
+              "d1": 17.932,
+              "d3": 16.114
             },
             "selectionPrice": 397.57000732421875,
             "invalidatedAt": "2026-12-02T14:30:00.000Z",
@@ -19347,9 +19348,11 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0,
               "h4": 0,
-              "d1": 0.446
+              "d1": 0.446,
+              "d3": -1.922
             },
-            "selectionPrice": 180.5500030517578
+            "selectionPrice": 180.5500030517578,
+            "invalidatedAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "SNOW",
@@ -19383,7 +19386,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0,
               "h4": 0,
-              "d1": -3.482
+              "d1": -3.482,
+              "d3": 0.562
             },
             "selectionPrice": 299.7200012207031,
             "invalidatedAt": "2026-12-02T14:30:00.000Z",
@@ -19421,7 +19425,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0,
               "h4": 0,
-              "d1": 0.721
+              "d1": 0.721,
+              "d3": -7.953
             },
             "selectionPrice": 341.8599853515625,
             "invalidatedAt": "2026-12-04T14:30:00.000Z"
@@ -19458,10 +19463,12 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0,
               "h4": 0,
-              "d1": -0.081
+              "d1": -0.081,
+              "d3": 1.125
             },
             "selectionPrice": 130.97999572753906,
-            "invalidatedAt": "2026-12-02T14:30:00.000Z"
+            "invalidatedAt": "2026-12-02T14:30:00.000Z",
+            "triggeredAt": "2026-12-07T14:30:00.000Z"
           }
         ]
       },
@@ -19501,10 +19508,12 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0.391,
               "h4": 6.358,
-              "d1": 5.37
+              "d1": 5.37,
+              "d3": -4.317
             },
             "selectionPrice": 154.3000030517578,
-            "triggeredAt": "2026-12-03T14:30:00.000Z"
+            "triggeredAt": "2026-12-03T14:30:00.000Z",
+            "invalidatedAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "PANW",
@@ -19538,7 +19547,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": -0.109,
               "h4": 15.684,
-              "d1": 16.186
+              "d1": 16.186,
+              "d3": 13.9
             },
             "selectionPrice": 400.56500244140625,
             "triggeredAt": "2026-12-03T14:30:00.000Z"
@@ -19575,7 +19585,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": -0.071,
               "h4": -1.288,
-              "d1": -0.551
+              "d1": -0.551,
+              "d3": -9.789
             },
             "selectionPrice": 342.80499267578125,
             "invalidatedAt": "2026-12-04T14:30:00.000Z"
@@ -19612,7 +19623,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0.087,
               "h4": 14.305,
-              "d1": 16.026
+              "d1": 16.026,
+              "d3": 6.488
             },
             "selectionPrice": 232.63499450683594,
             "triggeredAt": "2026-12-02T20:30:00.000Z"
@@ -19649,7 +19661,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0.245,
               "h4": -1.364,
-              "d1": -0.877
+              "d1": -0.877,
+              "d3": -1.666
             },
             "selectionPrice": 262.4599914550781,
             "invalidatedAt": "2026-12-03T14:30:00.000Z"
@@ -19692,7 +19705,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": -0.43,
               "h4": 0.953,
-              "d1": 0.627
+              "d1": 0.627,
+              "d3": -0.877
             },
             "selectionPrice": 469.05499267578125
           },
@@ -19728,7 +19742,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": -0.696,
               "h4": -6.496,
-              "d1": -6.292
+              "d1": -6.292,
+              "d3": -11.833
             },
             "selectionPrice": 379.7149963378906,
             "invalidatedAt": "2026-12-04T14:30:00.000Z"
@@ -19765,7 +19780,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": -0.391,
               "h4": -0.834,
-              "d1": -1.816
+              "d1": -1.816,
+              "d3": -1.055
             },
             "selectionPrice": 273.8299865722656,
             "triggeredAt": "2026-12-04T14:30:00.000Z",
@@ -19803,7 +19819,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": 0.62,
               "h4": -8.092,
-              "d1": -8.086
+              "d1": -8.086,
+              "d3": -9.466
             },
             "selectionPrice": 341.2200012207031,
             "invalidatedAt": "2026-12-04T14:30:00.000Z"
@@ -19840,7 +19857,8 @@ window.PORTFOLIO_DATA = {
             "outcomes": {
               "h1": -1.562,
               "h4": 0.609,
-              "d1": 0.736
+              "d1": 0.736,
+              "d3": 2.429
             },
             "selectionPrice": 291.5,
             "invalidatedAt": "2026-12-03T19:30:00.000Z",
@@ -19882,9 +19900,12 @@ window.PORTFOLIO_DATA = {
               "maxSelectedCorrelation": 0
             },
             "outcomes": {
-              "h1": -0.056
+              "h1": -0.056,
+              "h4": -1.495,
+              "d1": -1.495
             },
-            "selectionPrice": 461.17999267578125
+            "selectionPrice": 461.17999267578125,
+            "triggeredAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "DELL",
@@ -19916,9 +19937,12 @@ window.PORTFOLIO_DATA = {
               "maxSelectedCorrelation": 0.401
             },
             "outcomes": {
-              "h1": 0.014
+              "h1": 0.014,
+              "h4": -5.914,
+              "d1": -5.914
             },
-            "selectionPrice": 363.2850036621094
+            "selectionPrice": 363.2850036621094,
+            "invalidatedAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "IBM",
@@ -19950,9 +19974,12 @@ window.PORTFOLIO_DATA = {
               "maxSelectedCorrelation": 0.559
             },
             "outcomes": {
-              "h1": -0.129
+              "h1": -0.129,
+              "h4": 0.775,
+              "d1": 0.775
             },
-            "selectionPrice": 272.7749938964844
+            "selectionPrice": 272.7749938964844,
+            "triggeredAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "SNOW",
@@ -19984,9 +20011,12 @@ window.PORTFOLIO_DATA = {
               "maxSelectedCorrelation": 0.571
             },
             "outcomes": {
-              "h1": 0.94
+              "h1": 0.94,
+              "h4": 1.681,
+              "d1": 1.681
             },
-            "selectionPrice": 292.6549987792969
+            "selectionPrice": 292.6549987792969,
+            "triggeredAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "UNG",
@@ -20018,9 +20048,12 @@ window.PORTFOLIO_DATA = {
               "maxSelectedCorrelation": 0.754
             },
             "outcomes": {
-              "h1": 0.139
+              "h1": 0.139,
+              "h4": -1.012,
+              "d1": -1.012
             },
-            "selectionPrice": 10.055000305175781
+            "selectionPrice": 10.055000305175781,
+            "invalidatedAt": "2026-12-07T14:30:00.000Z"
           }
         ]
       },
@@ -20057,7 +20090,11 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 4475680985,
               "maxSelectedCorrelation": 0
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": 0,
+              "h4": 0,
+              "d1": 0
+            },
             "selectionPrice": 466.6099853515625
           },
           {
@@ -20089,8 +20126,13 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 29902060011,
               "maxSelectedCorrelation": 0.51
             },
-            "outcomes": {},
-            "selectionPrice": 727.0800170898438
+            "outcomes": {
+              "h1": 0,
+              "h4": 0,
+              "d1": 0
+            },
+            "selectionPrice": 727.0800170898438,
+            "invalidatedAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "IBM",
@@ -20121,8 +20163,13 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 1685126264,
               "maxSelectedCorrelation": 0.535
             },
-            "outcomes": {},
-            "selectionPrice": 270.6099853515625
+            "outcomes": {
+              "h1": 0,
+              "h4": 0,
+              "d1": 0
+            },
+            "selectionPrice": 270.6099853515625,
+            "triggeredAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "SNOW",
@@ -20153,8 +20200,13 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 2190566171,
               "maxSelectedCorrelation": 0.629
             },
-            "outcomes": {},
-            "selectionPrice": 293.19000244140625
+            "outcomes": {
+              "h1": 0,
+              "h4": 0,
+              "d1": 0
+            },
+            "selectionPrice": 293.19000244140625,
+            "triggeredAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "UNG",
@@ -20185,8 +20237,13 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 206004200,
               "maxSelectedCorrelation": 0.756
             },
-            "outcomes": {},
-            "selectionPrice": 10
+            "outcomes": {
+              "h1": 0,
+              "h4": 0,
+              "d1": 0
+            },
+            "selectionPrice": 10,
+            "invalidatedAt": "2026-12-07T14:30:00.000Z"
           }
         ]
       },
@@ -20223,7 +20280,10 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 4475680985,
               "maxSelectedCorrelation": 0
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": 0,
+              "h4": 0
+            },
             "selectionPrice": 466.6099853515625
           },
           {
@@ -20255,8 +20315,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 29902060011,
               "maxSelectedCorrelation": 0.51
             },
-            "outcomes": {},
-            "selectionPrice": 727.0800170898438
+            "outcomes": {
+              "h1": 0,
+              "h4": 0
+            },
+            "selectionPrice": 727.0800170898438,
+            "invalidatedAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "IBM",
@@ -20287,8 +20351,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 1685126264,
               "maxSelectedCorrelation": 0.535
             },
-            "outcomes": {},
-            "selectionPrice": 270.6099853515625
+            "outcomes": {
+              "h1": 0,
+              "h4": 0
+            },
+            "selectionPrice": 270.6099853515625,
+            "triggeredAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "SNOW",
@@ -20319,8 +20387,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 2190566171,
               "maxSelectedCorrelation": 0.629
             },
-            "outcomes": {},
-            "selectionPrice": 293.19000244140625
+            "outcomes": {
+              "h1": 0,
+              "h4": 0
+            },
+            "selectionPrice": 293.19000244140625,
+            "triggeredAt": "2026-12-07T14:30:00.000Z"
           },
           {
             "symbol": "UNG",
@@ -20351,13 +20423,183 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 206004200,
               "maxSelectedCorrelation": 0.756
             },
+            "outcomes": {
+              "h1": 0,
+              "h4": 0
+            },
+            "selectionPrice": 10,
+            "invalidatedAt": "2026-12-07T14:30:00.000Z"
+          }
+        ]
+      },
+      {
+        "selectedAt": "2026-12-07T15:28:21.288Z",
+        "method": "v2: momentum + relative strength vs SPY + ATR + realized volatility + volume expansion + gap; minimum $50m 10d dollar-volume for equities; abs 10d correlation <= 0.80",
+        "setups": [
+          {
+            "symbol": "PANW",
+            "quantScore": 2.21,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 472.13,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 447.55,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 13.833,
+              "momentum20d": 46.134,
+              "realizedVol10dAnnualized": 77.15,
+              "volumeRatio": 0.227,
+              "atrPct": 5.915,
+              "gapPct": 1.639,
+              "relativeStrength5dPct": 15.065,
+              "relativeStrength20dPct": 47.377,
+              "avgDollarVolume10d": 3949426581,
+              "maxSelectedCorrelation": 0
+            },
             "outcomes": {},
-            "selectionPrice": 10
+            "selectionPrice": 459.70001220703125
+          },
+          {
+            "symbol": "SHOP",
+            "quantScore": 1.73,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 158.02,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 151.07,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 12.922,
+              "momentum20d": 7.51,
+              "realizedVol10dAnnualized": 64.96,
+              "volumeRatio": 0.566,
+              "atrPct": 5.635,
+              "gapPct": 5.174,
+              "relativeStrength5dPct": 14.154,
+              "relativeStrength20dPct": 8.752,
+              "avgDollarVolume10d": 1091025823,
+              "maxSelectedCorrelation": 0.47
+            },
+            "outcomes": {},
+            "selectionPrice": 154.53500366210938
+          },
+          {
+            "symbol": "CSCO",
+            "quantScore": 1.487,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 115.41,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 111.57,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 15.653,
+              "momentum20d": 18.565,
+              "realizedVol10dAnnualized": 48.79,
+              "volumeRatio": 0.208,
+              "atrPct": 3.711,
+              "gapPct": -0.548,
+              "relativeStrength5dPct": 16.885,
+              "relativeStrength20dPct": 19.807,
+              "avgDollarVolume10d": 2524023556,
+              "maxSelectedCorrelation": 0.469
+            },
+            "outcomes": {},
+            "selectionPrice": 113.47000122070312
+          },
+          {
+            "symbol": "DELL",
+            "quantScore": 1.309,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 349.36,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 318.16,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 1.632,
+              "momentum20d": 5.317,
+              "realizedVol10dAnnualized": 134.92,
+              "volumeRatio": 0.372,
+              "atrPct": 10.011,
+              "gapPct": -5.972,
+              "relativeStrength5dPct": 2.864,
+              "relativeStrength20dPct": 6.56,
+              "avgDollarVolume10d": 3986169591,
+              "maxSelectedCorrelation": 0.726
+            },
+            "outcomes": {},
+            "selectionPrice": 333.9049987792969
+          },
+          {
+            "symbol": "CRWD",
+            "quantScore": 1.304,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 260.74,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 243.71,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 7.22,
+              "momentum20d": 16.126,
+              "realizedVol10dAnnualized": 97.46,
+              "volumeRatio": 0.215,
+              "atrPct": 6.989,
+              "gapPct": 0.311,
+              "relativeStrength5dPct": 8.452,
+              "relativeStrength20dPct": 17.369,
+              "avgDollarVolume10d": 4051834560,
+              "maxSelectedCorrelation": 0.798
+            },
+            "outcomes": {},
+            "selectionPrice": 252.16000366210938
           }
         ]
       }
     ],
-    "lastUpdatedAt": "2026-12-07T04:14:13.965Z"
+    "lastUpdatedAt": "2026-12-07T15:28:28.222Z"
   },
   "automationHealth": {
     "openai": {
