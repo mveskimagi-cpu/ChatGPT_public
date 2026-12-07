@@ -7,7 +7,7 @@ window.PORTFOLIO_DATA = {
     },
     "title": "€1000 Quant Challenge",
     "currency": "EUR",
-    "asOf": "2026-12-06 23:02 UTC",
+    "asOf": "2026-12-07 04:14 UTC",
     "lastTrade": "2026-10-06 16:57 UTC",
     "marketSource": "NVDA paper SELL: Google Finance last trade $230.55 at 2026-09-30 10:51:23 GMT-4 (17:51:23 Europe/Tallinn), after a $232.37 intraday high. EUR/USD 1.1358 USD per EUR from Investing.com real-time 1.1357/1.1359 bid/ask midpoint, raw time 11:04:37. See trade.execution and strategyState.latestReview.",
     "note": "Paper trading only — no real money is traded."
@@ -50,12 +50,12 @@ window.PORTFOLIO_DATA = {
   },
   "summary": {
     "initial": 1000,
-    "value": 828.7,
+    "value": 828.82,
     "cash": 448.57,
     "realized": -1.43,
-    "unrealized": -169.87,
-    "total": -171.3,
-    "totalPct": -17.13
+    "unrealized": -169.75,
+    "total": -171.18,
+    "totalPct": -17.12
   },
   "positions": [
     {
@@ -74,10 +74,10 @@ window.PORTFOLIO_DATA = {
       "lastDecision": "HOLD",
       "lastDecisionReason": "ON is at $84.39, modestly below the $85.35 entry but still above the $81.05 breakout trigger and $79.11 invalidation. No supplied fresh participation or reversal evidence justifies adding, reducing, or exiting.",
       "setupId": "ON-20261002-daily-quant",
-      "value": 161.69,
-      "pnl": -38.31,
-      "pnlPct": -19.15,
-      "fxUsdPerEur": 1.0829542875289917,
+      "value": 161.74,
+      "pnl": -38.26,
+      "pnlPct": -19.13,
+      "fxUsdPerEur": 1.082602620124817,
       "lastPriceAt": "2026-12-04T21:00:00.000Z"
     },
     {
@@ -110,10 +110,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-08T12:10:16.000Z",
-      "value": 61.12,
-      "pnl": -88.88,
-      "pnlPct": -59.26,
-      "fxUsdPerEur": 1.0829542875289917,
+      "value": 61.13,
+      "pnl": -88.87,
+      "pnlPct": -59.24,
+      "fxUsdPerEur": 1.082602620124817,
       "lastPriceAt": "2026-12-04T21:00:00.000Z"
     },
     {
@@ -146,10 +146,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-09T12:15:49.745Z",
-      "value": 68.21,
-      "pnl": -31.79,
-      "pnlPct": -31.79,
-      "fxUsdPerEur": 1.0829542875289917,
+      "value": 68.23,
+      "pnl": -31.77,
+      "pnlPct": -31.77,
+      "fxUsdPerEur": 1.082602620124817,
       "lastPriceAt": "2026-12-04T21:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-09T12:15:49.745Z",
-      "value": 89.12,
-      "pnl": -10.88,
-      "pnlPct": -10.88,
-      "fxUsdPerEur": 1.0829542875289917,
+      "value": 89.15,
+      "pnl": -10.85,
+      "pnlPct": -10.85,
+      "fxUsdPerEur": 1.082602620124817,
       "lastPriceAt": "2026-12-04T21:00:00.000Z"
     }
   ],
@@ -973,6 +973,10 @@ window.PORTFOLIO_DATA = {
     {
       "date": "2026-12-06 23:02",
       "value": 828.7
+    },
+    {
+      "date": "2026-12-07 04:14",
+      "value": 828.82
     }
   ],
   "strategyState": {
@@ -20960,6 +20964,11 @@ window.PORTFOLIO_DATA = {
               "spentMicroUsd": 0,
               "uncertainMicroUsd": 0,
               "requestCount": 0
+            },
+            "2026-12-07": {
+              "spentMicroUsd": 0,
+              "uncertainMicroUsd": 0,
+              "requestCount": 0
             }
           },
           "pending": {},
@@ -21014,7 +21023,7 @@ window.PORTFOLIO_DATA = {
       }
     },
     "monitor": {
-      "lastRunAt": "2026-12-06T23:02:03.218Z",
+      "lastRunAt": "2026-12-07T04:14:17.446Z",
       "status": "OK",
       "priceTimes": {
         "ON": "2026-12-04T21:00:00.000Z",
@@ -21022,8 +21031,8 @@ window.PORTFOLIO_DATA = {
         "HPE": "2026-12-04T21:00:00.000Z",
         "SHOP": "2026-12-04T21:00:00.000Z"
       },
-      "fxUsdPerEur": 1.0829542875289917,
-      "fxAt": "2026-12-04T22:25:00.000Z",
+      "fxUsdPerEur": 1.082602620124817,
+      "fxAt": "2026-12-07T04:14:08.000Z",
       "decisionStatus": "IDLE",
       "reason": "NO_FRESH_TRIGGER_QUOTES"
     }
