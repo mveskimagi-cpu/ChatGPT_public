@@ -1147,12 +1147,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $164.86 with sustained participation.",
         "invalidation": "Loss of $157.70 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
         "reason": "Quant score 2.77: 5d momentum 13.8%, 20d 8.1%, annualized 10d realized vol 64%, volume 9.54x, max selected correlation 0.00.",
-        "quantScore": 2.768,
+        "quantScore": 2.767,
         "metrics": {
           "momentum5d": 13.842,
           "momentum20d": 8.053,
@@ -1165,10 +1165,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 2694825887,
           "maxSelectedCorrelation": 0
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "WATCH_ONLY",
-        "setupId": "SHOP-20261212-daily-quant"
+        "setupId": "SHOP-20261213-daily-quant"
       },
       {
         "symbol": "UNG",
@@ -1186,12 +1186,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $11.49 with sustained participation.",
         "invalidation": "Loss of $11.03 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
-        "reason": "Quant score 1.66: 5d momentum 12.6%, 20d 10.2%, annualized 10d realized vol 58%, volume 1.33x, max selected correlation 0.34.",
-        "quantScore": 1.657,
+        "reason": "Quant score 1.65: 5d momentum 12.6%, 20d 10.2%, annualized 10d realized vol 58%, volume 1.33x, max selected correlation 0.34.",
+        "quantScore": 1.652,
         "metrics": {
           "momentum5d": 12.6,
           "momentum20d": 10.176,
@@ -1204,10 +1204,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 254901858,
           "maxSelectedCorrelation": 0.336
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "WATCH_ONLY",
-        "setupId": "UNG-20261212-daily-quant"
+        "setupId": "UNG-20261213-daily-quant"
       },
       {
         "symbol": "AVGO",
@@ -1225,12 +1225,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $358.94 with sustained participation.",
         "invalidation": "Loss of $342.66 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
         "reason": "Quant score 1.57: 5d momentum 10.6%, 20d 1.6%, annualized 10d realized vol 67%, volume 1.76x, max selected correlation 0.33.",
-        "quantScore": 1.569,
+        "quantScore": 1.565,
         "metrics": {
           "momentum5d": 10.6,
           "momentum20d": 1.616,
@@ -1243,10 +1243,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 11419658655,
           "maxSelectedCorrelation": 0.325
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "WATCH_ONLY",
-        "setupId": "AVGO-20261212-daily-quant"
+        "setupId": "AVGO-20261213-daily-quant"
       },
       {
         "symbol": "META",
@@ -1264,12 +1264,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $696.63 with sustained participation.",
         "invalidation": "Loss of $678.05 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
         "reason": "Quant score 1.44: 5d momentum 9.9%, 20d 9.3%, annualized 10d realized vol 39%, volume 1.51x, max selected correlation 0.73.",
-        "quantScore": 1.442,
+        "quantScore": 1.437,
         "metrics": {
           "momentum5d": 9.851,
           "momentum20d": 9.315,
@@ -1282,10 +1282,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 10500431730,
           "maxSelectedCorrelation": 0.728
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "WATCH_ONLY",
-        "setupId": "META-20261212-daily-quant"
+        "setupId": "META-20261213-daily-quant"
       },
       {
         "symbol": "CSCO",
@@ -1303,12 +1303,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $119.53 with sustained participation.",
         "invalidation": "Loss of $115.63 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
-        "reason": "Quant score 1.31: 5d momentum 7.4%, 20d 16.7%, annualized 10d realized vol 48%, volume 0.97x, max selected correlation 0.24.",
-        "quantScore": 1.307,
+        "reason": "Quant score 1.30: 5d momentum 7.4%, 20d 16.7%, annualized 10d realized vol 48%, volume 0.97x, max selected correlation 0.24.",
+        "quantScore": 1.302,
         "metrics": {
           "momentum5d": 7.418,
           "momentum20d": 16.693,
@@ -1321,10 +1321,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 3308918775,
           "maxSelectedCorrelation": 0.236
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "WATCH_ONLY",
-        "setupId": "CSCO-20261212-daily-quant"
+        "setupId": "CSCO-20261213-daily-quant"
       }
     ],
     "pendingSetups": [
@@ -1344,12 +1344,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $164.86 with sustained participation.",
         "invalidation": "Loss of $157.70 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
         "reason": "Quant score 2.77: 5d momentum 13.8%, 20d 8.1%, annualized 10d realized vol 64%, volume 9.54x, max selected correlation 0.00.",
-        "quantScore": 2.768,
+        "quantScore": 2.767,
         "metrics": {
           "momentum5d": 13.842,
           "momentum20d": 8.053,
@@ -1362,10 +1362,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 2694825887,
           "maxSelectedCorrelation": 0
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "UNTRIGGERED",
-        "setupId": "SHOP-20261212-daily-quant"
+        "setupId": "SHOP-20261213-daily-quant"
       },
       {
         "symbol": "UNG",
@@ -1383,12 +1383,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $11.49 with sustained participation.",
         "invalidation": "Loss of $11.03 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
-        "reason": "Quant score 1.66: 5d momentum 12.6%, 20d 10.2%, annualized 10d realized vol 58%, volume 1.33x, max selected correlation 0.34.",
-        "quantScore": 1.657,
+        "reason": "Quant score 1.65: 5d momentum 12.6%, 20d 10.2%, annualized 10d realized vol 58%, volume 1.33x, max selected correlation 0.34.",
+        "quantScore": 1.652,
         "metrics": {
           "momentum5d": 12.6,
           "momentum20d": 10.176,
@@ -1401,10 +1401,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 254901858,
           "maxSelectedCorrelation": 0.336
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "UNTRIGGERED",
-        "setupId": "UNG-20261212-daily-quant"
+        "setupId": "UNG-20261213-daily-quant"
       },
       {
         "symbol": "AVGO",
@@ -1422,12 +1422,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $358.94 with sustained participation.",
         "invalidation": "Loss of $342.66 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
         "reason": "Quant score 1.57: 5d momentum 10.6%, 20d 1.6%, annualized 10d realized vol 67%, volume 1.76x, max selected correlation 0.33.",
-        "quantScore": 1.569,
+        "quantScore": 1.565,
         "metrics": {
           "momentum5d": 10.6,
           "momentum20d": 1.616,
@@ -1440,10 +1440,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 11419658655,
           "maxSelectedCorrelation": 0.325
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "UNTRIGGERED",
-        "setupId": "AVGO-20261212-daily-quant"
+        "setupId": "AVGO-20261213-daily-quant"
       },
       {
         "symbol": "META",
@@ -1461,12 +1461,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $696.63 with sustained participation.",
         "invalidation": "Loss of $678.05 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
         "reason": "Quant score 1.44: 5d momentum 9.9%, 20d 9.3%, annualized 10d realized vol 39%, volume 1.51x, max selected correlation 0.73.",
-        "quantScore": 1.442,
+        "quantScore": 1.437,
         "metrics": {
           "momentum5d": 9.851,
           "momentum20d": 9.315,
@@ -1479,10 +1479,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 10500431730,
           "maxSelectedCorrelation": 0.728
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "UNTRIGGERED",
-        "setupId": "META-20261212-daily-quant"
+        "setupId": "META-20261213-daily-quant"
       },
       {
         "symbol": "CSCO",
@@ -1500,12 +1500,12 @@ window.PORTFOLIO_DATA = {
           "timeframeMinutes": 5,
           "requiredCloses": 1
         },
-        "expiresAt": "2026-12-15T18:56:07.505Z",
+        "expiresAt": "2026-12-16T23:24:39.178Z",
         "trigger": "Break above $119.53 with sustained participation.",
         "invalidation": "Loss of $115.63 or failed breakout/reversal of the ranked momentum signal.",
         "expectedHorizon": "1-3 trading days",
-        "reason": "Quant score 1.31: 5d momentum 7.4%, 20d 16.7%, annualized 10d realized vol 48%, volume 0.97x, max selected correlation 0.24.",
-        "quantScore": 1.307,
+        "reason": "Quant score 1.30: 5d momentum 7.4%, 20d 16.7%, annualized 10d realized vol 48%, volume 0.97x, max selected correlation 0.24.",
+        "quantScore": 1.302,
         "metrics": {
           "momentum5d": 7.418,
           "momentum20d": 16.693,
@@ -1518,10 +1518,10 @@ window.PORTFOLIO_DATA = {
           "avgDollarVolume10d": 3308918775,
           "maxSelectedCorrelation": 0.236
         },
-        "createdAt": "2026-12-12T18:56:07.505Z",
-        "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+        "createdAt": "2026-12-13T23:24:39.178Z",
+        "lastReviewedAt": "2026-12-13T23:24:39.178Z",
         "status": "UNTRIGGERED",
-        "setupId": "CSCO-20261212-daily-quant"
+        "setupId": "CSCO-20261213-daily-quant"
       }
     ],
     "candidateDecisions": [
@@ -1563,7 +1563,7 @@ window.PORTFOLIO_DATA = {
       "BTC and ETH remained below their breakout levels and vulnerable to further range failure.",
       "Cboe VIX was delayed and several macro page clock times lacked explicit timezones; SHADOW output remains research only."
     ],
-    "lastReviewedAt": "2026-12-12T18:56:07.505Z",
+    "lastReviewedAt": "2026-12-13T23:24:39.178Z",
     "evidence": [
       {
         "id": "current-market-review",
@@ -2182,7 +2182,7 @@ window.PORTFOLIO_DATA = {
       }
     ],
     "dailyUniverseSelection": {
-      "selectedAt": "2026-12-12T18:56:07.505Z",
+      "selectedAt": "2026-12-13T23:24:39.178Z",
       "version": 2,
       "method": "v2: momentum + relative strength vs SPY + ATR + realized volatility + volume expansion + gap; minimum $50m 10d dollar-volume for equities; abs 10d correlation <= 0.80",
       "universeSize": 116,
@@ -2201,12 +2201,12 @@ window.PORTFOLIO_DATA = {
         "gap": 0.05
       },
       "correlationCap": 0.8,
-      "previousSelectedAt": "2026-12-10T20:13:47.734Z",
+      "previousSelectedAt": "2026-12-12T18:56:07.505Z",
       "factorNote": "Heatmap shows cross-sectional z-scores. Higher volatility is rewarded by this opportunity score, not a safety rating. Correlation is measured against earlier selected candidates at the selection gate. Regime fit is not scored by selector v2.",
       "selected": [
         {
           "symbol": "SHOP",
-          "quantScore": 2.768,
+          "quantScore": 2.767,
           "metrics": {
             "momentum5d": 13.842,
             "momentum20d": 8.053,
@@ -2222,7 +2222,7 @@ window.PORTFOLIO_DATA = {
         },
         {
           "symbol": "UNG",
-          "quantScore": 1.657,
+          "quantScore": 1.652,
           "metrics": {
             "momentum5d": 12.6,
             "momentum20d": 10.176,
@@ -2238,7 +2238,7 @@ window.PORTFOLIO_DATA = {
         },
         {
           "symbol": "AVGO",
-          "quantScore": 1.569,
+          "quantScore": 1.565,
           "metrics": {
             "momentum5d": 10.6,
             "momentum20d": 1.616,
@@ -2254,7 +2254,7 @@ window.PORTFOLIO_DATA = {
         },
         {
           "symbol": "META",
-          "quantScore": 1.442,
+          "quantScore": 1.437,
           "metrics": {
             "momentum5d": 9.851,
             "momentum20d": 9.315,
@@ -2270,7 +2270,7 @@ window.PORTFOLIO_DATA = {
         },
         {
           "symbol": "CSCO",
-          "quantScore": 1.307,
+          "quantScore": 1.302,
           "metrics": {
             "momentum5d": 7.418,
             "momentum20d": 16.693,
@@ -2289,11 +2289,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "SHOP",
           "rank": 1,
-          "previousRank": 4,
-          "rankChange": 3,
-          "rankChangeLabel": "+3",
+          "previousRank": 1,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "SELECTED",
-          "quantScore": 2.768,
+          "quantScore": 2.767,
           "metrics": {
             "momentum5d": 13.842,
             "momentum20d": 8.053,
@@ -2308,9 +2308,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Top-ranked eligible candidate passing the correlation gate.",
           "factors": {
-            "momentum": 2.835,
-            "participation": 9.296,
-            "volatility": 0.864,
+            "momentum": 2.823,
+            "participation": 9.33,
+            "volatility": 0.869,
             "gap": 0.405,
             "correlation": 0,
             "regimeFit": null
@@ -2329,23 +2329,23 @@ window.PORTFOLIO_DATA = {
             "timeframeMinutes": 5,
             "requiredCloses": 1
           },
-          "expiresAt": "2026-12-15T18:56:07.505Z",
+          "expiresAt": "2026-12-16T23:24:39.178Z",
           "trigger": "Break above $164.86 with sustained participation.",
           "invalidation": "Loss of $157.70 or failed breakout/reversal of the ranked momentum signal.",
           "expectedHorizon": "1-3 trading days",
           "reason": "Quant score 2.77: 5d momentum 13.8%, 20d 8.1%, annualized 10d realized vol 64%, volume 9.54x, max selected correlation 0.00.",
-          "createdAt": "2026-12-12T18:56:07.505Z",
-          "lastReviewedAt": "2026-12-12T18:56:07.505Z",
-          "setupId": "SHOP-20261212-daily-quant"
+          "createdAt": "2026-12-13T23:24:39.178Z",
+          "lastReviewedAt": "2026-12-13T23:24:39.178Z",
+          "setupId": "SHOP-20261213-daily-quant"
         },
         {
           "symbol": "UNG",
           "rank": 2,
-          "previousRank": 1,
-          "rankChange": -1,
-          "rankChangeLabel": "-1",
+          "previousRank": 2,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "SELECTED",
-          "quantScore": 1.657,
+          "quantScore": 1.652,
           "metrics": {
             "momentum5d": 12.6,
             "momentum20d": 10.176,
@@ -2360,9 +2360,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Top-ranked eligible candidate passing the correlation gate.",
           "factors": {
-            "momentum": 2.746,
-            "participation": 0.1,
-            "volatility": 0.448,
+            "momentum": 2.735,
+            "participation": 0.096,
+            "volatility": 0.451,
             "gap": 0.051,
             "correlation": 0.336,
             "regimeFit": null
@@ -2381,23 +2381,23 @@ window.PORTFOLIO_DATA = {
             "timeframeMinutes": 5,
             "requiredCloses": 1
           },
-          "expiresAt": "2026-12-15T18:56:07.505Z",
+          "expiresAt": "2026-12-16T23:24:39.178Z",
           "trigger": "Break above $11.49 with sustained participation.",
           "invalidation": "Loss of $11.03 or failed breakout/reversal of the ranked momentum signal.",
           "expectedHorizon": "1-3 trading days",
-          "reason": "Quant score 1.66: 5d momentum 12.6%, 20d 10.2%, annualized 10d realized vol 58%, volume 1.33x, max selected correlation 0.34.",
-          "createdAt": "2026-12-12T18:56:07.505Z",
-          "lastReviewedAt": "2026-12-12T18:56:07.505Z",
-          "setupId": "UNG-20261212-daily-quant"
+          "reason": "Quant score 1.65: 5d momentum 12.6%, 20d 10.2%, annualized 10d realized vol 58%, volume 1.33x, max selected correlation 0.34.",
+          "createdAt": "2026-12-13T23:24:39.178Z",
+          "lastReviewedAt": "2026-12-13T23:24:39.178Z",
+          "setupId": "UNG-20261213-daily-quant"
         },
         {
           "symbol": "AVGO",
           "rank": 3,
-          "previousRank": 13,
-          "rankChange": 10,
-          "rankChangeLabel": "+10",
+          "previousRank": 3,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "SELECTED",
-          "quantScore": 1.569,
+          "quantScore": 1.565,
           "metrics": {
             "momentum5d": 10.6,
             "momentum20d": 1.616,
@@ -2412,9 +2412,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Top-ranked eligible candidate passing the correlation gate.",
           "factors": {
-            "momentum": 2.172,
-            "participation": 0.572,
-            "volatility": 0.785,
+            "momentum": 2.162,
+            "participation": 0.57,
+            "volatility": 0.79,
             "gap": 1.641,
             "correlation": 0.325,
             "regimeFit": null
@@ -2433,23 +2433,23 @@ window.PORTFOLIO_DATA = {
             "timeframeMinutes": 5,
             "requiredCloses": 1
           },
-          "expiresAt": "2026-12-15T18:56:07.505Z",
+          "expiresAt": "2026-12-16T23:24:39.178Z",
           "trigger": "Break above $358.94 with sustained participation.",
           "invalidation": "Loss of $342.66 or failed breakout/reversal of the ranked momentum signal.",
           "expectedHorizon": "1-3 trading days",
           "reason": "Quant score 1.57: 5d momentum 10.6%, 20d 1.6%, annualized 10d realized vol 67%, volume 1.76x, max selected correlation 0.33.",
-          "createdAt": "2026-12-12T18:56:07.505Z",
-          "lastReviewedAt": "2026-12-12T18:56:07.505Z",
-          "setupId": "AVGO-20261212-daily-quant"
+          "createdAt": "2026-12-13T23:24:39.178Z",
+          "lastReviewedAt": "2026-12-13T23:24:39.178Z",
+          "setupId": "AVGO-20261213-daily-quant"
         },
         {
           "symbol": "META",
           "rank": 4,
-          "previousRank": 10,
-          "rankChange": 6,
-          "rankChangeLabel": "+6",
+          "previousRank": 4,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "SELECTED",
-          "quantScore": 1.442,
+          "quantScore": 1.437,
           "metrics": {
             "momentum5d": 9.851,
             "momentum20d": 9.315,
@@ -2464,9 +2464,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Top-ranked eligible candidate passing the correlation gate.",
           "factors": {
-            "momentum": 2.35,
-            "participation": 0.299,
-            "volatility": 0.06,
+            "momentum": 2.34,
+            "participation": 0.296,
+            "volatility": 0.061,
             "gap": 2.03,
             "correlation": 0.728,
             "regimeFit": null
@@ -2485,23 +2485,23 @@ window.PORTFOLIO_DATA = {
             "timeframeMinutes": 5,
             "requiredCloses": 1
           },
-          "expiresAt": "2026-12-15T18:56:07.505Z",
+          "expiresAt": "2026-12-16T23:24:39.178Z",
           "trigger": "Break above $696.63 with sustained participation.",
           "invalidation": "Loss of $678.05 or failed breakout/reversal of the ranked momentum signal.",
           "expectedHorizon": "1-3 trading days",
           "reason": "Quant score 1.44: 5d momentum 9.9%, 20d 9.3%, annualized 10d realized vol 39%, volume 1.51x, max selected correlation 0.73.",
-          "createdAt": "2026-12-12T18:56:07.505Z",
-          "lastReviewedAt": "2026-12-12T18:56:07.505Z",
-          "setupId": "META-20261212-daily-quant"
+          "createdAt": "2026-12-13T23:24:39.178Z",
+          "lastReviewedAt": "2026-12-13T23:24:39.178Z",
+          "setupId": "META-20261213-daily-quant"
         },
         {
           "symbol": "CSCO",
           "rank": 5,
-          "previousRank": 2,
-          "rankChange": -3,
-          "rankChangeLabel": "-3",
+          "previousRank": 5,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "SELECTED",
-          "quantScore": 1.307,
+          "quantScore": 1.302,
           "metrics": {
             "momentum5d": 7.418,
             "momentum20d": 16.693,
@@ -2516,9 +2516,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Top-ranked eligible candidate passing the correlation gate.",
           "factors": {
-            "momentum": 2.292,
-            "participation": -0.31,
-            "volatility": 0.198,
+            "momentum": 2.284,
+            "participation": -0.315,
+            "volatility": 0.2,
             "gap": 0.352,
             "correlation": 0.236,
             "regimeFit": null
@@ -2537,14 +2537,14 @@ window.PORTFOLIO_DATA = {
             "timeframeMinutes": 5,
             "requiredCloses": 1
           },
-          "expiresAt": "2026-12-15T18:56:07.505Z",
+          "expiresAt": "2026-12-16T23:24:39.178Z",
           "trigger": "Break above $119.53 with sustained participation.",
           "invalidation": "Loss of $115.63 or failed breakout/reversal of the ranked momentum signal.",
           "expectedHorizon": "1-3 trading days",
-          "reason": "Quant score 1.31: 5d momentum 7.4%, 20d 16.7%, annualized 10d realized vol 48%, volume 0.97x, max selected correlation 0.24.",
-          "createdAt": "2026-12-12T18:56:07.505Z",
-          "lastReviewedAt": "2026-12-12T18:56:07.505Z",
-          "setupId": "CSCO-20261212-daily-quant"
+          "reason": "Quant score 1.30: 5d momentum 7.4%, 20d 16.7%, annualized 10d realized vol 48%, volume 0.97x, max selected correlation 0.24.",
+          "createdAt": "2026-12-13T23:24:39.178Z",
+          "lastReviewedAt": "2026-12-13T23:24:39.178Z",
+          "setupId": "CSCO-20261213-daily-quant"
         },
         {
           "symbol": "MU",
@@ -2553,7 +2553,7 @@ window.PORTFOLIO_DATA = {
           "rankChange": 0,
           "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 1.261,
+          "quantScore": 1.26,
           "metrics": {
             "momentum5d": 4.081,
             "momentum20d": -6.724,
@@ -2568,9 +2568,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 1.004,
-            "participation": -0.116,
-            "volatility": 2.1,
+            "momentum": 0.999,
+            "participation": -0.121,
+            "volatility": 2.108,
             "gap": 1.807,
             "correlation": 0.64,
             "regimeFit": null
@@ -2579,9 +2579,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "PANW",
           "rank": 7,
-          "previousRank": 3,
-          "rankChange": -4,
-          "rankChangeLabel": "-4",
+          "previousRank": 7,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": 0.992,
           "metrics": {
@@ -2598,9 +2598,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 1.077,
-            "participation": -0.344,
-            "volatility": 1.372,
+            "momentum": 1.074,
+            "participation": -0.349,
+            "volatility": 1.379,
             "gap": 0.443,
             "correlation": 0.56,
             "regimeFit": null
@@ -2609,11 +2609,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "COIN",
           "rank": 8,
-          "previousRank": 11,
-          "rankChange": 3,
-          "rankChangeLabel": "+3",
+          "previousRank": 8,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.856,
+          "quantScore": 0.855,
           "metrics": {
             "momentum5d": 6.8,
             "momentum20d": -28.429,
@@ -2628,52 +2628,22 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.583,
-            "participation": -0.85,
-            "volatility": 1.966,
+            "momentum": 0.579,
+            "participation": -0.858,
+            "volatility": 1.975,
             "gap": 0.612,
             "correlation": 0.383,
             "regimeFit": null
           }
         },
         {
-          "symbol": "ABNB",
-          "rank": 9,
-          "previousRank": 17,
-          "rankChange": 8,
-          "rankChangeLabel": "+8",
-          "status": "REJECT",
-          "quantScore": 0.839,
-          "metrics": {
-            "momentum5d": 5.07,
-            "momentum20d": 4.682,
-            "realizedVol10dAnnualized": 31.31,
-            "volumeRatio": 1.145,
-            "atrPct": 2.963,
-            "gapPct": 2.738,
-            "relativeStrength5dPct": 8.201,
-            "relativeStrength20dPct": 11.857,
-            "avgDollarVolume10d": 912801504,
-            "maxSelectedCorrelation": 0.824
-          },
-          "selectionReason": "Absolute correlation with earlier selected instruments exceeds 0.80.",
-          "factors": {
-            "momentum": 1.547,
-            "participation": -0.112,
-            "volatility": -0.325,
-            "gap": 1.937,
-            "correlation": 0.824,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "IBM",
-          "rank": 10,
-          "previousRank": 5,
-          "rankChange": -5,
-          "rankChangeLabel": "-5",
+          "rank": 9,
+          "previousRank": 10,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
-          "quantScore": 0.839,
+          "quantScore": 0.837,
           "metrics": {
             "momentum5d": 1.733,
             "momentum20d": 10.91,
@@ -2688,22 +2658,52 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 1.328,
-            "participation": -0.129,
-            "volatility": 0.301,
+            "momentum": 1.323,
+            "participation": -0.133,
+            "volatility": 0.305,
             "gap": 0.614,
             "correlation": 0.783,
             "regimeFit": null
           }
         },
         {
+          "symbol": "ABNB",
+          "rank": 10,
+          "previousRank": 9,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
+          "status": "REJECT",
+          "quantScore": 0.835,
+          "metrics": {
+            "momentum5d": 5.07,
+            "momentum20d": 4.682,
+            "realizedVol10dAnnualized": 31.31,
+            "volumeRatio": 1.145,
+            "atrPct": 2.963,
+            "gapPct": 2.738,
+            "relativeStrength5dPct": 8.201,
+            "relativeStrength20dPct": 11.857,
+            "avgDollarVolume10d": 912801504,
+            "maxSelectedCorrelation": 0.824
+          },
+          "selectionReason": "Absolute correlation with earlier selected instruments exceeds 0.80.",
+          "factors": {
+            "momentum": 1.541,
+            "participation": -0.117,
+            "volatility": -0.325,
+            "gap": 1.937,
+            "correlation": 0.824,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "NFLX",
           "rank": 11,
-          "previousRank": 24,
-          "rankChange": 13,
-          "rankChangeLabel": "+13",
+          "previousRank": 11,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.792,
+          "quantScore": 0.788,
           "metrics": {
             "momentum5d": 6.744,
             "momentum20d": -4.106,
@@ -2718,9 +2718,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 1.453,
-            "participation": 0.619,
-            "volatility": -0.317,
+            "momentum": 1.446,
+            "participation": 0.618,
+            "volatility": -0.316,
             "gap": 0.524,
             "correlation": 0.659,
             "regimeFit": null
@@ -2729,11 +2729,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "PLTR",
           "rank": 12,
-          "previousRank": 9,
-          "rankChange": -3,
-          "rankChangeLabel": "-3",
+          "previousRank": 12,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.728,
+          "quantScore": 0.726,
           "metrics": {
             "momentum5d": 1.074,
             "momentum20d": 4.31,
@@ -2748,9 +2748,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 1.003,
-            "participation": -0.103,
-            "volatility": 0.497,
+            "momentum": 0.998,
+            "participation": -0.108,
+            "volatility": 0.5,
             "gap": 0.759,
             "correlation": 0.496,
             "regimeFit": null
@@ -2759,11 +2759,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "GE",
           "rank": 13,
-          "previousRank": 32,
-          "rankChange": 19,
-          "rankChangeLabel": "+19",
+          "previousRank": 13,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.594,
+          "quantScore": 0.591,
           "metrics": {
             "momentum5d": 2.782,
             "momentum20d": 1.004,
@@ -2778,9 +2778,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 1.111,
-            "participation": 0.287,
-            "volatility": -0.373,
+            "momentum": 1.105,
+            "participation": 0.284,
+            "volatility": -0.372,
             "gap": 1.324,
             "correlation": 0.553,
             "regimeFit": null
@@ -2789,9 +2789,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "MRVL",
           "rank": 14,
-          "previousRank": 22,
-          "rankChange": 8,
-          "rankChangeLabel": "+8",
+          "previousRank": 14,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": 0.45,
           "metrics": {
@@ -2808,9 +2808,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.012,
-            "participation": -0.441,
-            "volatility": 1.619,
+            "momentum": 0.01,
+            "participation": -0.447,
+            "volatility": 1.624,
             "gap": 0.03,
             "correlation": 0.655,
             "regimeFit": null
@@ -2819,9 +2819,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "KLAC",
           "rank": 15,
-          "previousRank": 78,
-          "rankChange": 63,
-          "rankChangeLabel": "+63",
+          "previousRank": 15,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": 0.398,
           "metrics": {
@@ -2838,9 +2838,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.043,
-            "participation": -0.362,
-            "volatility": 1.3,
+            "momentum": -0.044,
+            "participation": -0.367,
+            "volatility": 1.305,
             "gap": 1.353,
             "correlation": 0.727,
             "regimeFit": null
@@ -2849,11 +2849,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "DIS",
           "rank": 16,
-          "previousRank": 14,
-          "rankChange": -2,
-          "rankChangeLabel": "-2",
+          "previousRank": 16,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.393,
+          "quantScore": 0.389,
           "metrics": {
             "momentum5d": 1.284,
             "momentum20d": 10.071,
@@ -2868,20 +2868,50 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 1.238,
-            "participation": -0.54,
-            "volatility": -0.816,
+            "momentum": 1.233,
+            "participation": -0.547,
+            "volatility": -0.817,
             "gap": 0.215,
             "correlation": 0.433,
             "regimeFit": null
           }
         },
         {
-          "symbol": "SOXX",
+          "symbol": "ETH",
           "rank": 17,
-          "previousRank": 80,
-          "rankChange": 63,
-          "rankChangeLabel": "+63",
+          "previousRank": 20,
+          "rankChange": 3,
+          "rankChangeLabel": "+3",
+          "status": "WATCH",
+          "quantScore": 0.387,
+          "metrics": {
+            "momentum5d": 3.021,
+            "momentum20d": -14.522,
+            "realizedVol10dAnnualized": 86.1,
+            "volumeRatio": 0.587,
+            "atrPct": 3.103,
+            "gapPct": 0,
+            "relativeStrength5dPct": 6.151,
+            "relativeStrength20dPct": -7.346,
+            "avgDollarVolume10d": 326368023,
+            "maxSelectedCorrelation": 0.311
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": 0.578,
+            "participation": -0.744,
+            "volatility": 0.45,
+            "gap": 0.166,
+            "correlation": 0.311,
+            "regimeFit": null
+          }
+        },
+        {
+          "symbol": "SOXX",
+          "rank": 18,
+          "previousRank": 17,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
           "status": "WATCH",
           "quantScore": 0.29,
           "metrics": {
@@ -2898,9 +2928,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.17,
-            "participation": 0.065,
-            "volatility": 1.12,
+            "momentum": -0.171,
+            "participation": 0.061,
+            "volatility": 1.125,
             "gap": 0.814,
             "correlation": 0.755,
             "regimeFit": null
@@ -2908,12 +2938,12 @@ window.PORTFOLIO_DATA = {
         },
         {
           "symbol": "ARM",
-          "rank": 18,
-          "previousRank": 65,
-          "rankChange": 47,
-          "rankChangeLabel": "+47",
+          "rank": 19,
+          "previousRank": 18,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
           "status": "WATCH",
-          "quantScore": 0.259,
+          "quantScore": 0.26,
           "metrics": {
             "momentum5d": -2.751,
             "momentum20d": -22.822,
@@ -2929,81 +2959,21 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.484,
-            "participation": -0.659,
-            "volatility": 1.893,
+            "participation": -0.666,
+            "volatility": 1.899,
             "gap": 0.463,
             "correlation": 0.757,
             "regimeFit": null
           }
         },
         {
-          "symbol": "BTC",
-          "rank": 19,
-          "previousRank": 8,
-          "rankChange": -11,
-          "rankChangeLabel": "-11",
-          "status": "WATCH",
-          "quantScore": 0.257,
-          "metrics": {
-            "momentum5d": 0.708,
-            "momentum20d": -20.556,
-            "realizedVol10dAnnualized": 107.42,
-            "volumeRatio": 0.216,
-            "atrPct": 4.454,
-            "gapPct": 0,
-            "relativeStrength5dPct": 3.838,
-            "relativeStrength20dPct": -13.38,
-            "avgDollarVolume10d": 1652426711,
-            "maxSelectedCorrelation": 0.309
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": 0.058,
-            "participation": -1.152,
-            "volatility": 1.109,
-            "gap": 0.166,
-            "correlation": 0.309,
-            "regimeFit": null
-          }
-        },
-        {
-          "symbol": "ETH",
-          "rank": 20,
-          "previousRank": 7,
-          "rankChange": -13,
-          "rankChangeLabel": "-13",
-          "status": "WATCH",
-          "quantScore": 0.248,
-          "metrics": {
-            "momentum5d": 1.259,
-            "momentum20d": -13.213,
-            "realizedVol10dAnnualized": 85.87,
-            "volumeRatio": 0.254,
-            "atrPct": 3.114,
-            "gapPct": 0,
-            "relativeStrength5dPct": 4.389,
-            "relativeStrength20dPct": -6.038,
-            "avgDollarVolume10d": 383176645,
-            "maxSelectedCorrelation": 0.331
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": 0.395,
-            "participation": -1.11,
-            "volatility": 0.443,
-            "gap": 0.166,
-            "correlation": 0.331,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "SCHW",
-          "rank": 21,
-          "previousRank": 16,
-          "rankChange": -5,
-          "rankChangeLabel": "-5",
+          "rank": 20,
+          "previousRank": 21,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
-          "quantScore": 0.241,
+          "quantScore": 0.239,
           "metrics": {
             "momentum5d": 0.523,
             "momentum20d": -2.608,
@@ -3018,9 +2988,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.68,
-            "participation": -0.039,
-            "volatility": -0.501,
+            "momentum": 0.676,
+            "participation": -0.044,
+            "volatility": -0.502,
             "gap": 0.436,
             "correlation": 0.279,
             "regimeFit": null
@@ -3028,10 +2998,10 @@ window.PORTFOLIO_DATA = {
         },
         {
           "symbol": "RIVN",
-          "rank": 22,
-          "previousRank": 99,
-          "rankChange": 77,
-          "rankChangeLabel": "+77",
+          "rank": 21,
+          "previousRank": 22,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
           "quantScore": 0.236,
           "metrics": {
@@ -3048,9 +3018,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.067,
-            "participation": -0.159,
-            "volatility": 0.92,
+            "momentum": -0.068,
+            "participation": -0.164,
+            "volatility": 0.925,
             "gap": 0.254,
             "correlation": 0.533,
             "regimeFit": null
@@ -3058,12 +3028,12 @@ window.PORTFOLIO_DATA = {
         },
         {
           "symbol": "GM",
-          "rank": 23,
-          "previousRank": 27,
-          "rankChange": 4,
-          "rankChangeLabel": "+4",
+          "rank": 22,
+          "previousRank": 23,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
-          "quantScore": 0.229,
+          "quantScore": 0.227,
           "metrics": {
             "momentum5d": -0.308,
             "momentum20d": -5.366,
@@ -3078,22 +3048,52 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.47,
-            "participation": 0.166,
-            "volatility": -0.233,
+            "momentum": 0.467,
+            "participation": 0.163,
+            "volatility": -0.232,
             "gap": 0.474,
             "correlation": 0.466,
             "regimeFit": null
           }
         },
         {
+          "symbol": "BTC",
+          "rank": 23,
+          "previousRank": 19,
+          "rankChange": -4,
+          "rankChangeLabel": "-4",
+          "status": "WATCH",
+          "quantScore": 0.208,
+          "metrics": {
+            "momentum5d": 0.905,
+            "momentum20d": -21.993,
+            "realizedVol10dAnnualized": 97.44,
+            "volumeRatio": 0.321,
+            "atrPct": 4.36,
+            "gapPct": 0,
+            "relativeStrength5dPct": 4.035,
+            "relativeStrength20dPct": -14.818,
+            "avgDollarVolume10d": 1332032167,
+            "maxSelectedCorrelation": 0.328
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": 0.03,
+            "participation": -1.043,
+            "volatility": 0.958,
+            "gap": 0.166,
+            "correlation": 0.328,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "MCD",
           "rank": 24,
-          "previousRank": 28,
-          "rankChange": 4,
-          "rankChangeLabel": "+4",
+          "previousRank": 24,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.209,
+          "quantScore": 0.206,
           "metrics": {
             "momentum5d": -0.302,
             "momentum20d": 3.268,
@@ -3108,9 +3108,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.782,
-            "participation": -0.117,
-            "volatility": -0.801,
+            "momentum": 0.779,
+            "participation": -0.122,
+            "volatility": -0.802,
             "gap": 0.616,
             "correlation": 0.503,
             "regimeFit": null
@@ -3119,11 +3119,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "TLT",
           "rank": 25,
-          "previousRank": 15,
-          "rankChange": -10,
-          "rankChangeLabel": "-10",
+          "previousRank": 25,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.205,
+          "quantScore": 0.202,
           "metrics": {
             "momentum5d": 1.577,
             "momentum20d": 1.063,
@@ -3138,52 +3138,22 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.953,
-            "participation": 0.024,
-            "volatility": -1.141,
+            "momentum": 0.948,
+            "participation": 0.019,
+            "volatility": -1.143,
             "gap": 0.42,
             "correlation": 0.378,
             "regimeFit": null
           }
         },
         {
-          "symbol": "RTX",
-          "rank": 26,
-          "previousRank": 31,
-          "rankChange": 5,
-          "rankChangeLabel": "+5",
-          "status": "WATCH",
-          "quantScore": 0.188,
-          "metrics": {
-            "momentum5d": -0.107,
-            "momentum20d": 2.36,
-            "realizedVol10dAnnualized": 13.2,
-            "volumeRatio": 1.305,
-            "atrPct": 1.742,
-            "gapPct": 0.63,
-            "relativeStrength5dPct": 3.023,
-            "relativeStrength20dPct": 9.535,
-            "avgDollarVolume10d": 761867902,
-            "maxSelectedCorrelation": 0.398
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": 0.776,
-            "participation": 0.068,
-            "volatility": -0.912,
-            "gap": 0.573,
-            "correlation": 0.398,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "AMAT",
-          "rank": 27,
-          "previousRank": 90,
-          "rankChange": 63,
-          "rankChangeLabel": "+63",
+          "rank": 26,
+          "previousRank": 27,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
-          "quantScore": 0.185,
+          "quantScore": 0.186,
           "metrics": {
             "momentum5d": -3.647,
             "momentum20d": -21.568,
@@ -3199,21 +3169,51 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.558,
-            "participation": -0.197,
-            "volatility": 1.521,
+            "participation": -0.202,
+            "volatility": 1.527,
             "gap": 1.098,
             "correlation": 0.741,
             "regimeFit": null
           }
         },
         {
+          "symbol": "RTX",
+          "rank": 27,
+          "previousRank": 26,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
+          "status": "WATCH",
+          "quantScore": 0.186,
+          "metrics": {
+            "momentum5d": -0.107,
+            "momentum20d": 2.36,
+            "realizedVol10dAnnualized": 13.2,
+            "volumeRatio": 1.305,
+            "atrPct": 1.742,
+            "gapPct": 0.63,
+            "relativeStrength5dPct": 3.023,
+            "relativeStrength20dPct": 9.535,
+            "avgDollarVolume10d": 761867902,
+            "maxSelectedCorrelation": 0.398
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": 0.772,
+            "participation": 0.064,
+            "volatility": -0.914,
+            "gap": 0.573,
+            "correlation": 0.398,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "HOOD",
           "rank": 28,
-          "previousRank": 29,
-          "rankChange": 1,
-          "rankChangeLabel": "+1",
+          "previousRank": 28,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.169,
+          "quantScore": 0.17,
           "metrics": {
             "momentum5d": -2.795,
             "momentum20d": -20.631,
@@ -3229,8 +3229,8 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.411,
-            "participation": -0.426,
-            "volatility": 1.264,
+            "participation": -0.432,
+            "volatility": 1.269,
             "gap": 1.175,
             "correlation": 0.354,
             "regimeFit": null
@@ -3239,11 +3239,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "SNOW",
           "rank": 29,
-          "previousRank": 12,
-          "rankChange": -17,
-          "rankChangeLabel": "-17",
+          "previousRank": 29,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.165,
+          "quantScore": 0.169,
           "metrics": {
             "momentum5d": -9.615,
             "momentum20d": -12.024,
@@ -3258,20 +3258,50 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.007,
-            "participation": 3.034,
-            "volatility": 1.283,
+            "momentum": -1.005,
+            "participation": 3.042,
+            "volatility": 1.288,
             "gap": 0.618,
             "correlation": 0.365,
             "regimeFit": null
           }
         },
         {
-          "symbol": "SMH",
+          "symbol": "ON",
           "rank": 30,
-          "previousRank": 93,
-          "rankChange": 63,
-          "rankChangeLabel": "+63",
+          "previousRank": 31,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
+          "status": "WATCH",
+          "quantScore": 0.164,
+          "metrics": {
+            "momentum5d": -3.946,
+            "momentum20d": -13.38,
+            "realizedVol10dAnnualized": 67.78,
+            "volumeRatio": 0.895,
+            "atrPct": 6.418,
+            "gapPct": 0.6,
+            "relativeStrength5dPct": -0.816,
+            "relativeStrength20dPct": -6.204,
+            "avgDollarVolume10d": 581128362,
+            "maxSelectedCorrelation": 0.787
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": -0.303,
+            "participation": -0.397,
+            "volatility": 1.143,
+            "gap": 0.554,
+            "correlation": 0.787,
+            "regimeFit": null
+          }
+        },
+        {
+          "symbol": "SMH",
+          "rank": 31,
+          "previousRank": 30,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
           "status": "WATCH",
           "quantScore": 0.164,
           "metrics": {
@@ -3289,49 +3319,19 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.279,
-            "participation": 0.091,
-            "volatility": 0.909,
+            "participation": 0.087,
+            "volatility": 0.912,
             "gap": 0.709,
             "correlation": 0.749,
             "regimeFit": null
           }
         },
         {
-          "symbol": "ON",
-          "rank": 31,
-          "previousRank": 103,
-          "rankChange": 72,
-          "rankChangeLabel": "+72",
-          "status": "WATCH",
-          "quantScore": 0.164,
-          "metrics": {
-            "momentum5d": -3.946,
-            "momentum20d": -13.38,
-            "realizedVol10dAnnualized": 67.78,
-            "volumeRatio": 0.895,
-            "atrPct": 6.418,
-            "gapPct": 0.6,
-            "relativeStrength5dPct": -0.816,
-            "relativeStrength20dPct": -6.204,
-            "avgDollarVolume10d": 581128362,
-            "maxSelectedCorrelation": 0.787
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": -0.302,
-            "participation": -0.392,
-            "volatility": 1.138,
-            "gap": 0.554,
-            "correlation": 0.787,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "ORCL",
           "rank": 32,
-          "previousRank": 98,
-          "rankChange": 66,
-          "rankChangeLabel": "+66",
+          "previousRank": 32,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": 0.163,
           "metrics": {
@@ -3348,9 +3348,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.218,
-            "participation": -0.534,
-            "volatility": 1.066,
+            "momentum": -0.219,
+            "participation": -0.54,
+            "volatility": 1.069,
             "gap": 0.336,
             "correlation": 0.692,
             "regimeFit": null
@@ -3359,11 +3359,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "V",
           "rank": 33,
-          "previousRank": 37,
-          "rankChange": 4,
-          "rankChangeLabel": "+4",
+          "previousRank": 33,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.159,
+          "quantScore": 0.156,
           "metrics": {
             "momentum5d": -0.364,
             "momentum20d": 0.905,
@@ -3378,9 +3378,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.689,
-            "participation": -0.015,
-            "volatility": -0.818,
+            "momentum": 0.685,
+            "participation": -0.019,
+            "volatility": -0.819,
             "gap": 0.542,
             "correlation": 0.573,
             "regimeFit": null
@@ -3389,11 +3389,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "AMZN",
           "rank": 34,
-          "previousRank": 62,
-          "rankChange": 28,
-          "rankChangeLabel": "+28",
+          "previousRank": 34,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.142,
+          "quantScore": 0.139,
           "metrics": {
             "momentum5d": -0.837,
             "momentum20d": -5.177,
@@ -3408,8 +3408,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.407,
-            "participation": -0.151,
+            "momentum": 0.404,
+            "participation": -0.156,
             "volatility": -0.303,
             "gap": 0.476,
             "correlation": 0.564,
@@ -3419,11 +3419,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "F",
           "rank": 35,
-          "previousRank": 20,
-          "rankChange": -15,
-          "rankChangeLabel": "-15",
+          "previousRank": 35,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.138,
+          "quantScore": 0.137,
           "metrics": {
             "momentum5d": -2.588,
             "momentum20d": -4.735,
@@ -3438,9 +3438,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.19,
-            "participation": -0.362,
-            "volatility": 0.111,
+            "momentum": 0.188,
+            "participation": -0.368,
+            "volatility": 0.113,
             "gap": 0.733,
             "correlation": 0.358,
             "regimeFit": null
@@ -3449,11 +3449,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "INTC",
           "rank": 36,
-          "previousRank": 73,
-          "rankChange": 37,
-          "rankChangeLabel": "+37",
+          "previousRank": 36,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.132,
+          "quantScore": 0.134,
           "metrics": {
             "momentum5d": -6.597,
             "momentum20d": -12.56,
@@ -3468,9 +3468,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.625,
-            "participation": -0.373,
-            "volatility": 1.602,
+            "momentum": -0.624,
+            "participation": -0.378,
+            "volatility": 1.607,
             "gap": 0.651,
             "correlation": 0.676,
             "regimeFit": null
@@ -3479,11 +3479,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "ABBV",
           "rank": 37,
-          "previousRank": 18,
-          "rankChange": -19,
-          "rankChangeLabel": "-19",
+          "previousRank": 37,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.126,
+          "quantScore": 0.123,
           "metrics": {
             "momentum5d": 0.425,
             "momentum20d": -1.424,
@@ -3498,9 +3498,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.71,
-            "participation": -0.372,
-            "volatility": -0.783,
+            "momentum": 0.706,
+            "participation": -0.378,
+            "volatility": -0.785,
             "gap": 0.153,
             "correlation": 0.751,
             "regimeFit": null
@@ -3509,11 +3509,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "MA",
           "rank": 38,
-          "previousRank": 49,
-          "rankChange": 11,
-          "rankChangeLabel": "+11",
+          "previousRank": 38,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.108,
+          "quantScore": 0.106,
           "metrics": {
             "momentum5d": -1.007,
             "momentum20d": 0.091,
@@ -3528,9 +3528,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.574,
-            "participation": 0.285,
-            "volatility": -0.835,
+            "momentum": 0.571,
+            "participation": 0.282,
+            "volatility": -0.836,
             "gap": 0.285,
             "correlation": 0.621,
             "regimeFit": null
@@ -3539,11 +3539,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "FXI",
           "rank": 39,
-          "previousRank": 70,
-          "rankChange": 31,
-          "rankChangeLabel": "+31",
+          "previousRank": 39,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "REJECT",
-          "quantScore": 0.108,
+          "quantScore": 0.105,
           "metrics": {
             "momentum5d": 1.288,
             "momentum20d": -7.252,
@@ -3558,9 +3558,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Absolute correlation with earlier selected instruments exceeds 0.80.",
           "factors": {
-            "momentum": 0.614,
-            "participation": -0.013,
-            "volatility": -0.96,
+            "momentum": 0.611,
+            "participation": -0.018,
+            "volatility": -0.961,
             "gap": 1.191,
             "correlation": 0.896,
             "regimeFit": null
@@ -3569,11 +3569,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "HPE",
           "rank": 40,
-          "previousRank": 34,
-          "rankChange": -6,
-          "rankChangeLabel": "-6",
+          "previousRank": 40,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.073,
+          "quantScore": 0.075,
           "metrics": {
             "momentum5d": -8.827,
             "momentum20d": -16.139,
@@ -3588,9 +3588,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.05,
-            "participation": -0.083,
-            "volatility": 1.863,
+            "momentum": -1.048,
+            "participation": -0.088,
+            "volatility": 1.868,
             "gap": 2.007,
             "correlation": 0.79,
             "regimeFit": null
@@ -3599,11 +3599,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "DELL",
           "rank": 41,
-          "previousRank": 19,
-          "rankChange": -22,
-          "rankChangeLabel": "-22",
+          "previousRank": 41,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.054,
+          "quantScore": 0.06,
           "metrics": {
             "momentum5d": -15.308,
             "momentum20d": -19.503,
@@ -3618,9 +3618,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -2.033,
+            "momentum": -2.027,
             "participation": 1.022,
-            "volatility": 2.688,
+            "volatility": 2.695,
             "gap": 5.275,
             "correlation": 0.647,
             "regimeFit": null
@@ -3629,11 +3629,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "LQD",
           "rank": 42,
-          "previousRank": 41,
-          "rankChange": -1,
-          "rankChangeLabel": "-1",
+          "previousRank": 42,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": 0.032,
+          "quantScore": 0.028,
           "metrics": {
             "momentum5d": 0.533,
             "momentum20d": -0.164,
@@ -3648,50 +3648,20 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.77,
-            "participation": 0.033,
-            "volatility": -1.371,
+            "momentum": 0.766,
+            "participation": 0.029,
+            "volatility": -1.373,
             "gap": 0.328,
             "correlation": 0.413,
             "regimeFit": null
           }
         },
         {
-          "symbol": "NOC",
-          "rank": 43,
-          "previousRank": 33,
-          "rankChange": -10,
-          "rankChangeLabel": "-10",
-          "status": "WATCH",
-          "quantScore": 0.018,
-          "metrics": {
-            "momentum5d": -3.12,
-            "momentum20d": 3.182,
-            "realizedVol10dAnnualized": 23.49,
-            "volumeRatio": 1.117,
-            "atrPct": 2.143,
-            "gapPct": 0.005,
-            "relativeStrength5dPct": 0.01,
-            "relativeStrength20dPct": 10.357,
-            "avgDollarVolume10d": 409517449,
-            "maxSelectedCorrelation": 0.755
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": 0.405,
-            "participation": -0.143,
-            "volatility": -0.662,
-            "gap": 0.169,
-            "correlation": 0.755,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "QCOM",
-          "rank": 44,
-          "previousRank": 92,
-          "rankChange": 48,
-          "rankChangeLabel": "+48",
+          "rank": 43,
+          "previousRank": 44,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
           "quantScore": 0.017,
           "metrics": {
@@ -3708,22 +3678,52 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.241,
-            "participation": -0.439,
-            "volatility": 0.531,
+            "momentum": -0.242,
+            "participation": -0.445,
+            "volatility": 0.534,
             "gap": 0.689,
             "correlation": 0.699,
             "regimeFit": null
           }
         },
         {
+          "symbol": "NOC",
+          "rank": 44,
+          "previousRank": 43,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
+          "status": "WATCH",
+          "quantScore": 0.016,
+          "metrics": {
+            "momentum5d": -3.12,
+            "momentum20d": 3.182,
+            "realizedVol10dAnnualized": 23.49,
+            "volumeRatio": 1.117,
+            "atrPct": 2.143,
+            "gapPct": 0.005,
+            "relativeStrength5dPct": 0.01,
+            "relativeStrength20dPct": 10.357,
+            "avgDollarVolume10d": 409517449,
+            "maxSelectedCorrelation": 0.755
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": 0.402,
+            "participation": -0.148,
+            "volatility": -0.662,
+            "gap": 0.169,
+            "correlation": 0.755,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "NKE",
           "rank": 45,
-          "previousRank": 58,
-          "rankChange": 13,
-          "rankChangeLabel": "+13",
+          "previousRank": 45,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.006,
+          "quantScore": -0.007,
           "metrics": {
             "momentum5d": -1.67,
             "momentum20d": -10.856,
@@ -3738,9 +3738,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.091,
-            "participation": -0.499,
-            "volatility": -0.111,
+            "momentum": 0.089,
+            "participation": -0.505,
+            "volatility": -0.11,
             "gap": 0.545,
             "correlation": 0.605,
             "regimeFit": null
@@ -3749,11 +3749,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "LMT",
           "rank": 46,
-          "previousRank": 23,
-          "rankChange": -23,
-          "rankChangeLabel": "-23",
+          "previousRank": 46,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.023,
+          "quantScore": -0.025,
           "metrics": {
             "momentum5d": -2.674,
             "momentum20d": 0.048,
@@ -3768,9 +3768,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.351,
-            "participation": -0.197,
-            "volatility": -0.699,
+            "momentum": 0.349,
+            "participation": -0.202,
+            "volatility": -0.7,
             "gap": 0.277,
             "correlation": 0.721,
             "regimeFit": null
@@ -3779,11 +3779,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "QQQ",
           "rank": 47,
-          "previousRank": 69,
-          "rankChange": 22,
-          "rankChangeLabel": "+22",
+          "previousRank": 47,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.029,
+          "quantScore": -0.03,
           "metrics": {
             "momentum5d": -2.115,
             "momentum20d": -7.215,
@@ -3798,8 +3798,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.163,
-            "participation": -0.056,
+            "momentum": 0.161,
+            "participation": -0.061,
             "volatility": -0.422,
             "gap": 0.273,
             "correlation": 0.701,
@@ -3809,11 +3809,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "WMT",
           "rank": 48,
-          "previousRank": 44,
-          "rankChange": -4,
-          "rankChangeLabel": "-4",
+          "previousRank": 48,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.032,
+          "quantScore": -0.035,
           "metrics": {
             "momentum5d": -2.043,
             "momentum20d": -1.194,
@@ -3828,9 +3828,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.39,
-            "participation": -0.24,
-            "volatility": -0.787,
+            "momentum": 0.388,
+            "participation": -0.245,
+            "volatility": -0.789,
             "gap": 0.264,
             "correlation": 0.513,
             "regimeFit": null
@@ -3839,11 +3839,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "USO",
           "rank": 49,
-          "previousRank": 46,
-          "rankChange": -3,
-          "rankChangeLabel": "-3",
+          "previousRank": 49,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.038,
+          "quantScore": -0.037,
           "metrics": {
             "momentum5d": -7.007,
             "momentum20d": -8.906,
@@ -3858,52 +3858,22 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.548,
+            "momentum": -0.547,
             "participation": 1.195,
-            "volatility": -0.041,
+            "volatility": -0.039,
             "gap": 3.127,
             "correlation": 0.29,
             "regimeFit": null
           }
         },
         {
-          "symbol": "AMD",
-          "rank": 50,
-          "previousRank": 110,
-          "rankChange": 60,
-          "rankChangeLabel": "+60",
-          "status": "WATCH",
-          "quantScore": -0.047,
-          "metrics": {
-            "momentum5d": -6.84,
-            "momentum20d": -23.986,
-            "realizedVol10dAnnualized": 86.4,
-            "volumeRatio": 0.943,
-            "atrPct": 8.096,
-            "gapPct": 0.245,
-            "relativeStrength5dPct": -3.71,
-            "relativeStrength20dPct": -16.811,
-            "avgDollarVolume10d": 10994146516,
-            "maxSelectedCorrelation": 0.65
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": -1.069,
-            "participation": -0.337,
-            "volatility": 1.861,
-            "gap": 0.325,
-            "correlation": 0.65,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "CRWD",
-          "rank": 51,
-          "previousRank": 50,
-          "rankChange": -1,
-          "rankChangeLabel": "-1",
+          "rank": 50,
+          "previousRank": 51,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
-          "quantScore": -0.048,
+          "quantScore": -0.044,
           "metrics": {
             "momentum5d": -13.434,
             "momentum20d": 1.022,
@@ -3918,22 +3888,52 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.044,
-            "participation": -0.402,
-            "volatility": 1.845,
+            "momentum": -1.041,
+            "participation": -0.408,
+            "volatility": 1.854,
             "gap": 0.264,
             "correlation": 0.596,
             "regimeFit": null
           }
         },
         {
+          "symbol": "AMD",
+          "rank": 51,
+          "previousRank": 50,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
+          "status": "WATCH",
+          "quantScore": -0.045,
+          "metrics": {
+            "momentum5d": -6.84,
+            "momentum20d": -23.986,
+            "realizedVol10dAnnualized": 86.4,
+            "volumeRatio": 0.943,
+            "atrPct": 8.096,
+            "gapPct": 0.245,
+            "relativeStrength5dPct": -3.71,
+            "relativeStrength20dPct": -16.811,
+            "avgDollarVolume10d": 10994146516,
+            "maxSelectedCorrelation": 0.65
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": -1.068,
+            "participation": -0.343,
+            "volatility": 1.868,
+            "gap": 0.325,
+            "correlation": 0.65,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "GLD",
           "rank": 52,
-          "previousRank": 42,
-          "rankChange": -10,
-          "rankChangeLabel": "-10",
+          "previousRank": 52,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.05,
+          "quantScore": -0.052,
           "metrics": {
             "momentum5d": -1.764,
             "momentum20d": -6.676,
@@ -3948,8 +3948,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.229,
-            "participation": -0.623,
+            "momentum": 0.227,
+            "participation": -0.63,
             "volatility": -0.51,
             "gap": 0.789,
             "correlation": 0.567,
@@ -3959,11 +3959,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "XLK",
           "rank": 53,
-          "previousRank": 71,
-          "rankChange": 18,
-          "rankChangeLabel": "+18",
+          "previousRank": 53,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.063,
+          "quantScore": -0.064,
           "metrics": {
             "momentum5d": -2.948,
             "momentum20d": -10.49,
@@ -3978,9 +3978,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.065,
-            "participation": -0.256,
-            "volatility": -0.035,
+            "momentum": -0.067,
+            "participation": -0.261,
+            "volatility": -0.034,
             "gap": 0.174,
             "correlation": 0.772,
             "regimeFit": null
@@ -3989,11 +3989,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "XLRE",
           "rank": 54,
-          "previousRank": 52,
-          "rankChange": -2,
-          "rankChangeLabel": "-2",
+          "previousRank": 54,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.07,
+          "quantScore": -0.072,
           "metrics": {
             "momentum5d": -1.781,
             "momentum20d": -2.288,
@@ -4008,9 +4008,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.385,
-            "participation": 0.039,
-            "volatility": -1.012,
+            "momentum": 0.383,
+            "participation": 0.034,
+            "volatility": -1.014,
             "gap": 0.36,
             "correlation": 0.559,
             "regimeFit": null
@@ -4019,11 +4019,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "HD",
           "rank": 55,
-          "previousRank": 57,
-          "rankChange": 2,
-          "rankChangeLabel": "+2",
+          "previousRank": 55,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.075,
+          "quantScore": -0.077,
           "metrics": {
             "momentum5d": -3.019,
             "momentum20d": -1.506,
@@ -4038,9 +4038,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.249,
-            "participation": -0.234,
-            "volatility": -0.741,
+            "momentum": 0.247,
+            "participation": -0.239,
+            "volatility": -0.742,
             "gap": 0.674,
             "correlation": 0.509,
             "regimeFit": null
@@ -4049,11 +4049,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "GOOGL",
           "rank": 56,
-          "previousRank": 77,
-          "rankChange": 21,
-          "rankChangeLabel": "+21",
+          "previousRank": 56,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.079,
+          "quantScore": -0.078,
           "metrics": {
             "momentum5d": -5.796,
             "momentum20d": -8.383,
@@ -4069,8 +4069,8 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.368,
-            "participation": 0.24,
-            "volatility": 0.132,
+            "participation": 0.236,
+            "volatility": 0.134,
             "gap": 1.204,
             "correlation": 0.458,
             "regimeFit": null
@@ -4079,11 +4079,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "LRCX",
           "rank": 57,
-          "previousRank": 104,
-          "rankChange": 47,
-          "rankChangeLabel": "+47",
+          "previousRank": 57,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.081,
+          "quantScore": -0.079,
           "metrics": {
             "momentum5d": -7.303,
             "momentum20d": -22.779,
@@ -4098,9 +4098,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.087,
-            "participation": -0.197,
-            "volatility": 1.646,
+            "momentum": -1.085,
+            "participation": -0.202,
+            "volatility": 1.652,
             "gap": 0.86,
             "correlation": 0.743,
             "regimeFit": null
@@ -4109,11 +4109,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "AAPL",
           "rank": 58,
-          "previousRank": 47,
-          "rankChange": -11,
-          "rankChangeLabel": "-11",
+          "previousRank": 58,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.082,
+          "quantScore": -0.084,
           "metrics": {
             "momentum5d": -2.087,
             "momentum20d": -4.775,
@@ -4128,9 +4128,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.255,
-            "participation": -0.069,
-            "volatility": -0.745,
+            "momentum": 0.253,
+            "participation": -0.073,
+            "volatility": -0.746,
             "gap": 0.164,
             "correlation": 0.519,
             "regimeFit": null
@@ -4139,9 +4139,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "ARKK",
           "rank": 59,
-          "previousRank": 101,
-          "rankChange": 42,
-          "rankChangeLabel": "+42",
+          "previousRank": 59,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.086,
           "metrics": {
@@ -4159,8 +4159,8 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.216,
-            "participation": -0.27,
-            "volatility": 0.158,
+            "participation": -0.276,
+            "volatility": 0.16,
             "gap": 0.25,
             "correlation": 0.569,
             "regimeFit": null
@@ -4169,11 +4169,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "MSFT",
           "rank": 60,
-          "previousRank": 107,
-          "rankChange": 47,
-          "rankChangeLabel": "+47",
+          "previousRank": 60,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.1,
+          "quantScore": -0.101,
           "metrics": {
             "momentum5d": -2.242,
             "momentum20d": -15.585,
@@ -4188,9 +4188,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.155,
-            "participation": -0.237,
-            "volatility": -0.054,
+            "momentum": -0.157,
+            "participation": -0.242,
+            "volatility": -0.053,
             "gap": 0.509,
             "correlation": 0.474,
             "regimeFit": null
@@ -4199,11 +4199,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "LOW",
           "rank": 61,
-          "previousRank": 60,
-          "rankChange": -1,
-          "rankChangeLabel": "-1",
+          "previousRank": 61,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.104,
+          "quantScore": -0.106,
           "metrics": {
             "momentum5d": -4.551,
             "momentum20d": -1.282,
@@ -4218,52 +4218,22 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.054,
-            "participation": -0.221,
-            "volatility": -0.567,
+            "momentum": 0.052,
+            "participation": -0.226,
+            "volatility": -0.568,
             "gap": 1.171,
             "correlation": 0.438,
             "regimeFit": null
           }
         },
         {
-          "symbol": "HYG",
-          "rank": 62,
-          "previousRank": 35,
-          "rankChange": -27,
-          "rankChangeLabel": "-27",
-          "status": "WATCH",
-          "quantScore": -0.108,
-          "metrics": {
-            "momentum5d": -0.301,
-            "momentum20d": -1.59,
-            "realizedVol10dAnnualized": 3.97,
-            "volumeRatio": 1.032,
-            "atrPct": 0.354,
-            "gapPct": 0.066,
-            "relativeStrength5dPct": 2.829,
-            "relativeStrength20dPct": 5.585,
-            "avgDollarVolume10d": 2888091099,
-            "maxSelectedCorrelation": 0.505
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": 0.607,
-            "participation": -0.239,
-            "volatility": -1.428,
-            "gap": 0.208,
-            "correlation": 0.505,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "LLY",
-          "rank": 63,
-          "previousRank": 48,
-          "rankChange": -15,
-          "rankChangeLabel": "-15",
+          "rank": 62,
+          "previousRank": 63,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "REJECT",
-          "quantScore": -0.109,
+          "quantScore": -0.111,
           "metrics": {
             "momentum5d": -3.456,
             "momentum20d": -4.344,
@@ -4278,8 +4248,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Absolute correlation with earlier selected instruments exceeds 0.80.",
           "factors": {
-            "momentum": 0.089,
-            "participation": -0.192,
+            "momentum": 0.087,
+            "participation": -0.197,
             "volatility": -0.475,
             "gap": 0.072,
             "correlation": 0.803,
@@ -4287,13 +4257,43 @@ window.PORTFOLIO_DATA = {
           }
         },
         {
+          "symbol": "HYG",
+          "rank": 63,
+          "previousRank": 62,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
+          "status": "WATCH",
+          "quantScore": -0.111,
+          "metrics": {
+            "momentum5d": -0.301,
+            "momentum20d": -1.59,
+            "realizedVol10dAnnualized": 3.97,
+            "volumeRatio": 1.032,
+            "atrPct": 0.354,
+            "gapPct": 0.066,
+            "relativeStrength5dPct": 2.829,
+            "relativeStrength20dPct": 5.585,
+            "avgDollarVolume10d": 2888091099,
+            "maxSelectedCorrelation": 0.505
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": 0.604,
+            "participation": -0.244,
+            "volatility": -1.43,
+            "gap": 0.208,
+            "correlation": 0.505,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "EEM",
           "rank": 64,
-          "previousRank": 55,
-          "rankChange": -9,
-          "rankChangeLabel": "-9",
+          "previousRank": 64,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.113,
+          "quantScore": -0.115,
           "metrics": {
             "momentum5d": -3.095,
             "momentum20d": -7.64,
@@ -4308,8 +4308,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.018,
-            "participation": -0.089,
+            "momentum": 0.016,
+            "participation": -0.094,
             "volatility": -0.399,
             "gap": 0.109,
             "correlation": 0.631,
@@ -4319,11 +4319,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "PYPL",
           "rank": 65,
-          "previousRank": 86,
-          "rankChange": 21,
-          "rankChangeLabel": "+21",
+          "previousRank": 65,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.135,
+          "quantScore": -0.136,
           "metrics": {
             "momentum5d": -3.512,
             "momentum20d": -6.708,
@@ -4338,8 +4338,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.004,
-            "participation": -0.404,
+            "momentum": -0.005,
+            "participation": -0.41,
             "volatility": -0.347,
             "gap": 0.237,
             "correlation": 0.774,
@@ -4349,9 +4349,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "ISRG",
           "rank": 66,
-          "previousRank": 91,
-          "rankChange": 25,
-          "rankChangeLabel": "+25",
+          "previousRank": 66,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.138,
           "metrics": {
@@ -4369,7 +4369,7 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.269,
-            "participation": 0.511,
+            "participation": 0.508,
             "volatility": -0.214,
             "gap": 0.463,
             "correlation": 0.668,
@@ -4379,11 +4379,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "MSTR",
           "rank": 67,
-          "previousRank": 89,
-          "rankChange": 22,
-          "rankChangeLabel": "+22",
+          "previousRank": 67,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.151,
+          "quantScore": -0.146,
           "metrics": {
             "momentum5d": -6.584,
             "momentum20d": -50.83,
@@ -4398,9 +4398,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -2.003,
-            "participation": -0.676,
-            "volatility": 3.347,
+            "momentum": -1.999,
+            "participation": -0.683,
+            "volatility": 3.358,
             "gap": 0.287,
             "correlation": 0.26,
             "regimeFit": null
@@ -4409,9 +4409,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "ADBE",
           "rank": 68,
-          "previousRank": 21,
-          "rankChange": -47,
-          "rankChangeLabel": "-47",
+          "previousRank": 68,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.156,
           "metrics": {
@@ -4429,8 +4429,8 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.397,
-            "participation": -0.167,
-            "volatility": 0.11,
+            "participation": -0.172,
+            "volatility": 0.111,
             "gap": 0.934,
             "correlation": 0.494,
             "regimeFit": null
@@ -4439,11 +4439,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "AXP",
           "rank": 69,
-          "previousRank": 74,
-          "rankChange": 5,
-          "rankChangeLabel": "+5",
+          "previousRank": 69,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.159,
+          "quantScore": -0.16,
           "metrics": {
             "momentum5d": -2.757,
             "momentum20d": -6.991,
@@ -4458,8 +4458,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.086,
-            "participation": -0.184,
+            "momentum": 0.084,
+            "participation": -0.189,
             "volatility": -0.631,
             "gap": 0.027,
             "correlation": 0.491,
@@ -4469,9 +4469,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "COP",
           "rank": 70,
-          "previousRank": 40,
-          "rankChange": -30,
-          "rankChangeLabel": "-30",
+          "previousRank": 70,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.161,
           "metrics": {
@@ -4488,50 +4488,20 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.411,
-            "participation": 0.607,
-            "volatility": -0.449,
+            "momentum": -0.41,
+            "participation": 0.605,
+            "volatility": -0.448,
             "gap": 2.781,
             "correlation": 0.575,
             "regimeFit": null
           }
         },
         {
-          "symbol": "SO",
-          "rank": 71,
-          "previousRank": 81,
-          "rankChange": 10,
-          "rankChangeLabel": "+10",
-          "status": "WATCH",
-          "quantScore": -0.164,
-          "metrics": {
-            "momentum5d": -3.496,
-            "momentum20d": -1.46,
-            "realizedVol10dAnnualized": 13.62,
-            "volumeRatio": 1.242,
-            "atrPct": 1.581,
-            "gapPct": 0.319,
-            "relativeStrength5dPct": -0.366,
-            "relativeStrength20dPct": 5.716,
-            "avgDollarVolume10d": 554908779,
-            "maxSelectedCorrelation": 0.441
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": 0.187,
-            "participation": -0.003,
-            "volatility": -0.952,
-            "gap": 0.372,
-            "correlation": 0.441,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "XLE",
-          "rank": 72,
-          "previousRank": 25,
-          "rankChange": -47,
-          "rankChangeLabel": "-47",
+          "rank": 71,
+          "previousRank": 72,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
           "quantScore": -0.166,
           "metrics": {
@@ -4549,21 +4519,51 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.418,
-            "participation": 1.418,
-            "volatility": -0.607,
+            "participation": 1.42,
+            "volatility": -0.606,
             "gap": 2.085,
             "correlation": 0.471,
             "regimeFit": null
           }
         },
         {
+          "symbol": "SO",
+          "rank": 72,
+          "previousRank": 71,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
+          "status": "WATCH",
+          "quantScore": -0.166,
+          "metrics": {
+            "momentum5d": -3.496,
+            "momentum20d": -1.46,
+            "realizedVol10dAnnualized": 13.62,
+            "volumeRatio": 1.242,
+            "atrPct": 1.581,
+            "gapPct": 0.319,
+            "relativeStrength5dPct": -0.366,
+            "relativeStrength20dPct": 5.716,
+            "avgDollarVolume10d": 554908779,
+            "maxSelectedCorrelation": 0.441
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": 0.186,
+            "participation": -0.007,
+            "volatility": -0.953,
+            "gap": 0.372,
+            "correlation": 0.441,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "DUK",
           "rank": 73,
-          "previousRank": 53,
-          "rankChange": -20,
-          "rankChangeLabel": "-20",
+          "previousRank": 73,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.197,
+          "quantScore": -0.199,
           "metrics": {
             "momentum5d": -4.025,
             "momentum20d": -1.491,
@@ -4578,9 +4578,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.116,
-            "participation": 0.246,
-            "volatility": -1.017,
+            "momentum": 0.114,
+            "participation": 0.243,
+            "volatility": -1.019,
             "gap": 0.386,
             "correlation": 0.764,
             "regimeFit": null
@@ -4589,11 +4589,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "XLV",
           "rank": 74,
-          "previousRank": 63,
-          "rankChange": -11,
-          "rankChangeLabel": "-11",
+          "previousRank": 74,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.214,
+          "quantScore": -0.216,
           "metrics": {
             "momentum5d": -3.193,
             "momentum20d": -5.022,
@@ -4608,9 +4608,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.099,
-            "participation": -0.281,
-            "volatility": -0.839,
+            "momentum": 0.098,
+            "participation": -0.287,
+            "volatility": -0.84,
             "gap": 0.223,
             "correlation": 0.725,
             "regimeFit": null
@@ -4619,11 +4619,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "GS",
           "rank": 75,
-          "previousRank": 100,
-          "rankChange": 25,
-          "rankChangeLabel": "+25",
+          "previousRank": 75,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.215,
+          "quantScore": -0.216,
           "metrics": {
             "momentum5d": -3.291,
             "momentum20d": -14.488,
@@ -4638,9 +4638,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.255,
-            "participation": 0.102,
-            "volatility": -0.292,
+            "momentum": -0.256,
+            "participation": 0.098,
+            "volatility": -0.291,
             "gap": 0.05,
             "correlation": 0.609,
             "regimeFit": null
@@ -4649,9 +4649,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "XOM",
           "rank": 76,
-          "previousRank": 45,
-          "rankChange": -31,
-          "rankChangeLabel": "-31",
+          "previousRank": 76,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.219,
           "metrics": {
@@ -4669,7 +4669,7 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.401,
-            "participation": 0.578,
+            "participation": 0.576,
             "volatility": -0.594,
             "gap": 2.449,
             "correlation": 0.58,
@@ -4679,9 +4679,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "CVX",
           "rank": 77,
-          "previousRank": 39,
-          "rankChange": -38,
-          "rankChangeLabel": "-38",
+          "previousRank": 77,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.219,
           "metrics": {
@@ -4699,7 +4699,7 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.412,
-            "participation": 0.557,
+            "participation": 0.555,
             "volatility": -0.582,
             "gap": 2.537,
             "correlation": 0.541,
@@ -4709,11 +4709,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "XLP",
           "rank": 78,
-          "previousRank": 26,
-          "rankChange": -52,
-          "rankChangeLabel": "-52",
+          "previousRank": 78,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.22,
+          "quantScore": -0.222,
           "metrics": {
             "momentum5d": -3.606,
             "momentum20d": -2.373,
@@ -4728,9 +4728,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.14,
-            "participation": -0.27,
-            "volatility": -0.951,
+            "momentum": 0.138,
+            "participation": -0.276,
+            "volatility": -0.952,
             "gap": 0.302,
             "correlation": 0.63,
             "regimeFit": null
@@ -4739,11 +4739,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "SPY",
           "rank": 79,
-          "previousRank": 76,
-          "rankChange": -3,
-          "rankChangeLabel": "-3",
+          "previousRank": 79,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.222,
+          "quantScore": -0.224,
           "metrics": {
             "momentum5d": -3.13,
             "momentum20d": -7.175,
@@ -4758,52 +4758,22 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.03,
-            "participation": 0.006,
-            "volatility": -0.815,
+            "momentum": 0.028,
+            "participation": 0.002,
+            "volatility": -0.816,
             "gap": 0.105,
             "correlation": 0.684,
             "regimeFit": null
           }
         },
         {
-          "symbol": "JNJ",
-          "rank": 80,
-          "previousRank": 83,
-          "rankChange": 3,
-          "rankChangeLabel": "+3",
-          "status": "WATCH",
-          "quantScore": -0.223,
-          "metrics": {
-            "momentum5d": -3.656,
-            "momentum20d": -7.821,
-            "realizedVol10dAnnualized": 22.06,
-            "volumeRatio": 1.126,
-            "atrPct": 2.329,
-            "gapPct": 0.152,
-            "relativeStrength5dPct": -0.526,
-            "relativeStrength20dPct": -0.645,
-            "avgDollarVolume10d": 2095187273,
-            "maxSelectedCorrelation": 0.698
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": -0.063,
-            "participation": -0.133,
-            "volatility": -0.628,
-            "gap": 0.264,
-            "correlation": 0.698,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "TMO",
-          "rank": 81,
-          "previousRank": 67,
-          "rankChange": -14,
-          "rankChangeLabel": "-14",
+          "rank": 80,
+          "previousRank": 81,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
-          "quantScore": -0.223,
+          "quantScore": -0.224,
           "metrics": {
             "momentum5d": -4.899,
             "momentum20d": -6.461,
@@ -4818,11 +4788,41 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.179,
-            "participation": -0.257,
-            "volatility": -0.349,
+            "momentum": -0.18,
+            "participation": -0.263,
+            "volatility": -0.348,
             "gap": 0.112,
             "correlation": 0.696,
+            "regimeFit": null
+          }
+        },
+        {
+          "symbol": "JNJ",
+          "rank": 81,
+          "previousRank": 80,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
+          "status": "WATCH",
+          "quantScore": -0.225,
+          "metrics": {
+            "momentum5d": -3.656,
+            "momentum20d": -7.821,
+            "realizedVol10dAnnualized": 22.06,
+            "volumeRatio": 1.126,
+            "atrPct": 2.329,
+            "gapPct": 0.152,
+            "relativeStrength5dPct": -0.526,
+            "relativeStrength20dPct": -0.645,
+            "avgDollarVolume10d": 2095187273,
+            "maxSelectedCorrelation": 0.698
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": -0.064,
+            "participation": -0.138,
+            "volatility": -0.628,
+            "gap": 0.264,
+            "correlation": 0.698,
             "regimeFit": null
           }
         },
@@ -4833,7 +4833,7 @@ window.PORTFOLIO_DATA = {
           "rankChange": 0,
           "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.224,
+          "quantScore": -0.226,
           "metrics": {
             "momentum5d": -3.729,
             "momentum20d": -5.442,
@@ -4848,52 +4848,22 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.013,
-            "participation": -0.57,
-            "volatility": -0.649,
+            "momentum": 0.012,
+            "participation": -0.576,
+            "volatility": -0.65,
             "gap": 0.407,
             "correlation": 0.591,
             "regimeFit": null
           }
         },
         {
-          "symbol": "XLY",
-          "rank": 83,
-          "previousRank": 94,
-          "rankChange": 11,
-          "rankChangeLabel": "+11",
-          "status": "WATCH",
-          "quantScore": -0.231,
-          "metrics": {
-            "momentum5d": -3.902,
-            "momentum20d": -4.728,
-            "realizedVol10dAnnualized": 15.66,
-            "volumeRatio": 0.959,
-            "atrPct": 2.075,
-            "gapPct": 0.621,
-            "relativeStrength5dPct": -0.771,
-            "relativeStrength20dPct": 2.448,
-            "avgDollarVolume10d": 910034722,
-            "maxSelectedCorrelation": 0.551
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": 0.016,
-            "participation": -0.32,
-            "volatility": -0.785,
-            "gap": 0.567,
-            "correlation": 0.551,
-            "regimeFit": null
-          }
-        },
-        {
           "symbol": "XLI",
-          "rank": 84,
-          "previousRank": 51,
-          "rankChange": -33,
-          "rankChangeLabel": "-33",
+          "rank": 83,
+          "previousRank": 84,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
-          "quantScore": -0.231,
+          "quantScore": -0.232,
           "metrics": {
             "momentum5d": -4.172,
             "momentum20d": -4.352,
@@ -4908,8 +4878,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.007,
-            "participation": -0.511,
+            "momentum": -0.008,
+            "participation": -0.517,
             "volatility": -0.646,
             "gap": 0.361,
             "correlation": 0.632,
@@ -4917,13 +4887,43 @@ window.PORTFOLIO_DATA = {
           }
         },
         {
+          "symbol": "XLY",
+          "rank": 84,
+          "previousRank": 83,
+          "rankChange": -1,
+          "rankChangeLabel": "-1",
+          "status": "WATCH",
+          "quantScore": -0.232,
+          "metrics": {
+            "momentum5d": -3.902,
+            "momentum20d": -4.728,
+            "realizedVol10dAnnualized": 15.66,
+            "volumeRatio": 0.959,
+            "atrPct": 2.075,
+            "gapPct": 0.621,
+            "relativeStrength5dPct": -0.771,
+            "relativeStrength20dPct": 2.448,
+            "avgDollarVolume10d": 910034722,
+            "maxSelectedCorrelation": 0.551
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": 0.014,
+            "participation": -0.325,
+            "volatility": -0.786,
+            "gap": 0.567,
+            "correlation": 0.551,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "PFE",
           "rank": 85,
-          "previousRank": 30,
-          "rankChange": -55,
-          "rankChangeLabel": "-55",
+          "previousRank": 85,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.233,
+          "quantScore": -0.235,
           "metrics": {
             "momentum5d": -3.604,
             "momentum20d": -5.535,
@@ -4938,9 +4938,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.026,
-            "participation": -0.316,
-            "volatility": -0.744,
+            "momentum": 0.025,
+            "participation": -0.322,
+            "volatility": -0.745,
             "gap": 0.143,
             "correlation": 0.706,
             "regimeFit": null
@@ -4949,9 +4949,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "TGT",
           "rank": 86,
-          "previousRank": 38,
-          "rankChange": -48,
-          "rankChangeLabel": "-48",
+          "previousRank": 86,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.235,
           "metrics": {
@@ -4969,7 +4969,7 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.202,
-            "participation": -0.491,
+            "participation": -0.497,
             "volatility": -0.298,
             "gap": 0.299,
             "correlation": 0.634,
@@ -4979,11 +4979,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "DIA",
           "rank": 87,
-          "previousRank": 43,
-          "rankChange": -44,
-          "rankChangeLabel": "-44",
+          "previousRank": 87,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.247,
+          "quantScore": -0.248,
           "metrics": {
             "momentum5d": -3.418,
             "momentum20d": -6.527,
@@ -4998,52 +4998,22 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.015,
-            "participation": 0.129,
-            "volatility": -0.904,
+            "momentum": 0.014,
+            "participation": 0.125,
+            "volatility": -0.905,
             "gap": 0.07,
             "correlation": 0.654,
             "regimeFit": null
           }
         },
         {
-          "symbol": "EWU",
+          "symbol": "SLV",
           "rank": 88,
-          "previousRank": 79,
-          "rankChange": -9,
-          "rankChangeLabel": "-9",
+          "previousRank": 89,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
           "quantScore": -0.252,
-          "metrics": {
-            "momentum5d": -2.791,
-            "momentum20d": -3.137,
-            "realizedVol10dAnnualized": 17.25,
-            "volumeRatio": 0.477,
-            "atrPct": 1.311,
-            "gapPct": -0.471,
-            "relativeStrength5dPct": 0.339,
-            "relativeStrength20dPct": 4.039,
-            "avgDollarVolume10d": 72486168,
-            "maxSelectedCorrelation": 0.576
-          },
-          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
-          "factors": {
-            "momentum": 0.221,
-            "participation": -0.859,
-            "volatility": -0.98,
-            "gap": 0.139,
-            "correlation": 0.576,
-            "regimeFit": null
-          }
-        },
-        {
-          "symbol": "SLV",
-          "rank": 89,
-          "previousRank": 36,
-          "rankChange": -53,
-          "rankChangeLabel": "-53",
-          "status": "WATCH",
-          "quantScore": -0.253,
           "metrics": {
             "momentum5d": -5.753,
             "momentum20d": -15.713,
@@ -5059,8 +5029,8 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.626,
-            "participation": -0.44,
-            "volatility": 0.415,
+            "participation": -0.446,
+            "volatility": 0.418,
             "gap": 0.232,
             "correlation": 0.62,
             "regimeFit": null
@@ -5068,10 +5038,10 @@ window.PORTFOLIO_DATA = {
         },
         {
           "symbol": "DE",
-          "rank": 90,
-          "previousRank": 64,
-          "rankChange": -26,
-          "rankChangeLabel": "-26",
+          "rank": 89,
+          "previousRank": 90,
+          "rankChange": 1,
+          "rankChangeLabel": "+1",
           "status": "WATCH",
           "quantScore": -0.254,
           "metrics": {
@@ -5089,7 +5059,7 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.433,
-            "participation": -0.007,
+            "participation": -0.011,
             "volatility": -0.103,
             "gap": 0.323,
             "correlation": 0.693,
@@ -5097,13 +5067,43 @@ window.PORTFOLIO_DATA = {
           }
         },
         {
+          "symbol": "EWU",
+          "rank": 90,
+          "previousRank": 88,
+          "rankChange": -2,
+          "rankChangeLabel": "-2",
+          "status": "WATCH",
+          "quantScore": -0.254,
+          "metrics": {
+            "momentum5d": -2.791,
+            "momentum20d": -3.137,
+            "realizedVol10dAnnualized": 17.25,
+            "volumeRatio": 0.477,
+            "atrPct": 1.311,
+            "gapPct": -0.471,
+            "relativeStrength5dPct": 0.339,
+            "relativeStrength20dPct": 4.039,
+            "avgDollarVolume10d": 72486168,
+            "maxSelectedCorrelation": 0.576
+          },
+          "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
+          "factors": {
+            "momentum": 0.219,
+            "participation": -0.867,
+            "volatility": -0.981,
+            "gap": 0.139,
+            "correlation": 0.576,
+            "regimeFit": null
+          }
+        },
+        {
           "symbol": "NVDA",
           "rank": 91,
-          "previousRank": 115,
-          "rankChange": 24,
-          "rankChangeLabel": "+24",
+          "previousRank": 91,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.262,
+          "quantScore": -0.26,
           "metrics": {
             "momentum5d": -8.126,
             "momentum20d": -26.593,
@@ -5118,9 +5118,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.334,
-            "participation": -0.342,
-            "volatility": 1.677,
+            "momentum": -1.332,
+            "participation": -0.348,
+            "volatility": 1.68,
             "gap": 0.052,
             "correlation": 0.795,
             "regimeFit": null
@@ -5129,11 +5129,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "EWJ",
           "rank": 92,
-          "previousRank": 68,
-          "rankChange": -24,
-          "rankChangeLabel": "-24",
+          "previousRank": 92,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.263,
+          "quantScore": -0.264,
           "metrics": {
             "momentum5d": -3.889,
             "momentum20d": -5.308,
@@ -5148,9 +5148,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.004,
-            "participation": -0.29,
-            "volatility": -0.78,
+            "momentum": -0.005,
+            "participation": -0.295,
+            "volatility": -0.781,
             "gap": 0.047,
             "correlation": 0.694,
             "regimeFit": null
@@ -5159,11 +5159,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "BAC",
           "rank": 93,
-          "previousRank": 96,
-          "rankChange": 3,
-          "rankChangeLabel": "+3",
+          "previousRank": 93,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.278,
+          "quantScore": -0.28,
           "metrics": {
             "momentum5d": -3.141,
             "momentum20d": -10.539,
@@ -5178,9 +5178,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.093,
-            "participation": -0.187,
-            "volatility": -0.724,
+            "momentum": -0.094,
+            "participation": -0.192,
+            "volatility": -0.726,
             "gap": 0.177,
             "correlation": 0.731,
             "regimeFit": null
@@ -5189,11 +5189,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "RSP",
           "rank": 94,
-          "previousRank": 61,
-          "rankChange": -33,
-          "rankChangeLabel": "-33",
+          "previousRank": 94,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.289,
+          "quantScore": -0.291,
           "metrics": {
             "momentum5d": -3.581,
             "momentum20d": -4.824,
@@ -5208,9 +5208,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": 0.055,
-            "participation": -0.423,
-            "volatility": -0.961,
+            "momentum": 0.053,
+            "participation": -0.429,
+            "volatility": -0.963,
             "gap": 0.23,
             "correlation": 0.652,
             "regimeFit": null
@@ -5219,11 +5219,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "BA",
           "rank": 95,
-          "previousRank": 105,
-          "rankChange": 10,
-          "rankChangeLabel": "+10",
+          "previousRank": 95,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.292,
+          "quantScore": -0.293,
           "metrics": {
             "momentum5d": -5.676,
             "momentum20d": -8.405,
@@ -5239,7 +5239,7 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.353,
-            "participation": -0.286,
+            "participation": -0.292,
             "volatility": -0.337,
             "gap": 0.632,
             "correlation": 0.708,
@@ -5249,11 +5249,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "COST",
           "rank": 96,
-          "previousRank": 56,
-          "rankChange": -40,
-          "rankChangeLabel": "-40",
+          "previousRank": 96,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.303,
+          "quantScore": -0.304,
           "metrics": {
             "momentum5d": -5.082,
             "momentum20d": -3.561,
@@ -5268,9 +5268,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.099,
-            "participation": -0.054,
-            "volatility": -0.87,
+            "momentum": -0.1,
+            "participation": -0.058,
+            "volatility": -0.871,
             "gap": 0.355,
             "correlation": 0.619,
             "regimeFit": null
@@ -5279,11 +5279,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "XLF",
           "rank": 97,
-          "previousRank": 75,
-          "rankChange": -22,
-          "rankChangeLabel": "-22",
+          "previousRank": 97,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.322,
+          "quantScore": -0.324,
           "metrics": {
             "momentum5d": -3.791,
             "momentum20d": -7.368,
@@ -5298,9 +5298,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.065,
-            "participation": -0.208,
-            "volatility": -0.914,
+            "momentum": -0.066,
+            "participation": -0.213,
+            "volatility": -0.915,
             "gap": 0.165,
             "correlation": 0.611,
             "regimeFit": null
@@ -5309,11 +5309,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "IWM",
           "rank": 98,
-          "previousRank": 66,
-          "rankChange": -32,
-          "rankChangeLabel": "-32",
+          "previousRank": 98,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.325,
+          "quantScore": -0.326,
           "metrics": {
             "momentum5d": -4.55,
             "momentum20d": -7.008,
@@ -5328,9 +5328,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.153,
-            "participation": -0.026,
-            "volatility": -0.81,
+            "momentum": -0.154,
+            "participation": -0.031,
+            "volatility": -0.811,
             "gap": 0.102,
             "correlation": 0.563,
             "regimeFit": null
@@ -5339,11 +5339,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "XLB",
           "rank": 99,
-          "previousRank": 54,
-          "rankChange": -45,
-          "rankChangeLabel": "-45",
+          "previousRank": 99,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.33,
+          "quantScore": -0.331,
           "metrics": {
             "momentum5d": -5.191,
             "momentum20d": -5.96,
@@ -5358,8 +5358,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.2,
-            "participation": -0.438,
+            "momentum": -0.201,
+            "participation": -0.444,
             "volatility": -0.662,
             "gap": 0.452,
             "correlation": 0.609,
@@ -5369,11 +5369,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "MS",
           "rank": 100,
-          "previousRank": 109,
-          "rankChange": 9,
-          "rankChangeLabel": "+9",
+          "previousRank": 100,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.352,
+          "quantScore": -0.353,
           "metrics": {
             "momentum5d": -4.556,
             "momentum20d": -14.926,
@@ -5389,7 +5389,7 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.439,
-            "participation": -0.086,
+            "participation": -0.091,
             "volatility": -0.407,
             "gap": 0.396,
             "correlation": 0.61,
@@ -5399,11 +5399,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "SBUX",
           "rank": 101,
-          "previousRank": 88,
-          "rankChange": -13,
-          "rankChangeLabel": "-13",
+          "previousRank": 101,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.358,
+          "quantScore": -0.359,
           "metrics": {
             "momentum5d": -6.044,
             "momentum20d": -6.488,
@@ -5418,9 +5418,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.332,
-            "participation": -0.055,
-            "volatility": -0.652,
+            "momentum": -0.333,
+            "participation": -0.059,
+            "volatility": -0.653,
             "gap": 0.513,
             "correlation": 0.718,
             "regimeFit": null
@@ -5429,11 +5429,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "XLU",
           "rank": 102,
-          "previousRank": 84,
-          "rankChange": -18,
-          "rankChangeLabel": "-18",
+          "previousRank": 102,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.377,
+          "quantScore": -0.378,
           "metrics": {
             "momentum5d": -5.855,
             "momentum20d": -4.587,
@@ -5449,8 +5449,8 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.239,
-            "participation": 0.009,
-            "volatility": -0.914,
+            "participation": 0.005,
+            "volatility": -0.915,
             "gap": 0.543,
             "correlation": 0.494,
             "regimeFit": null
@@ -5459,11 +5459,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "JPM",
           "rank": 103,
-          "previousRank": 106,
-          "rankChange": 3,
-          "rankChangeLabel": "+3",
+          "previousRank": 103,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.409,
+          "quantScore": -0.41,
           "metrics": {
             "momentum5d": -4.703,
             "momentum20d": -11.791,
@@ -5479,8 +5479,8 @@ window.PORTFOLIO_DATA = {
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
             "momentum": -0.346,
-            "participation": -0.244,
-            "volatility": -0.686,
+            "participation": -0.25,
+            "volatility": -0.687,
             "gap": 0.225,
             "correlation": 0.522,
             "regimeFit": null
@@ -5489,11 +5489,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "UNH",
           "rank": 104,
-          "previousRank": 95,
-          "rankChange": -9,
-          "rankChangeLabel": "-9",
+          "previousRank": 104,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.424,
+          "quantScore": -0.425,
           "metrics": {
             "momentum5d": -5.652,
             "momentum20d": -15.201,
@@ -5508,8 +5508,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.595,
-            "participation": 0.065,
+            "momentum": -0.594,
+            "participation": 0.061,
             "volatility": -0.358,
             "gap": 0.069,
             "correlation": 0.494,
@@ -5519,11 +5519,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "SLB",
           "rank": 105,
-          "previousRank": 72,
-          "rankChange": -33,
-          "rankChangeLabel": "-33",
+          "previousRank": 105,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.426,
+          "quantScore": -0.425,
           "metrics": {
             "momentum5d": -8.92,
             "momentum20d": -13.442,
@@ -5538,8 +5538,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.965,
-            "participation": 0.516,
+            "momentum": -0.964,
+            "participation": 0.513,
             "volatility": -0.114,
             "gap": 1.75,
             "correlation": 0.463,
@@ -5549,11 +5549,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "OXY",
           "rank": 106,
-          "previousRank": 85,
-          "rankChange": -21,
-          "rankChangeLabel": "-21",
+          "previousRank": 106,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.428,
+          "quantScore": -0.427,
           "metrics": {
             "momentum5d": -8.156,
             "momentum20d": -12.456,
@@ -5568,9 +5568,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.828,
-            "participation": 0.374,
-            "volatility": -0.416,
+            "momentum": -0.827,
+            "participation": 0.371,
+            "volatility": -0.415,
             "gap": 2.294,
             "correlation": 0.365,
             "regimeFit": null
@@ -5579,11 +5579,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "CAT",
           "rank": 107,
-          "previousRank": 59,
-          "rankChange": -48,
-          "rankChangeLabel": "-48",
+          "previousRank": 107,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.443,
+          "quantScore": -0.441,
           "metrics": {
             "momentum5d": -9.624,
             "momentum20d": -11.903,
@@ -5598,9 +5598,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.004,
-            "participation": -0.133,
-            "volatility": 0.322,
+            "momentum": -1.001,
+            "participation": -0.138,
+            "volatility": 0.325,
             "gap": 0.513,
             "correlation": 0.716,
             "regimeFit": null
@@ -5609,11 +5609,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "WFC",
           "rank": 108,
-          "previousRank": 102,
-          "rankChange": -6,
-          "rankChangeLabel": "-6",
+          "previousRank": 108,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.459,
+          "quantScore": -0.46,
           "metrics": {
             "momentum5d": -6.179,
             "momentum20d": -11.876,
@@ -5628,9 +5628,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.545,
-            "participation": -0.061,
-            "volatility": -0.591,
+            "momentum": -0.544,
+            "participation": -0.066,
+            "volatility": -0.592,
             "gap": 0.474,
             "correlation": 0.466,
             "regimeFit": null
@@ -5639,11 +5639,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "UBER",
           "rank": 109,
-          "previousRank": 111,
-          "rankChange": 2,
-          "rankChangeLabel": "+2",
+          "previousRank": 109,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.471,
+          "quantScore": -0.472,
           "metrics": {
             "momentum5d": -6.49,
             "momentum20d": -14.587,
@@ -5658,9 +5658,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.684,
-            "participation": 0.264,
-            "volatility": -0.49,
+            "momentum": -0.683,
+            "participation": 0.261,
+            "volatility": -0.491,
             "gap": 0.507,
             "correlation": 0.378,
             "regimeFit": null
@@ -5669,11 +5669,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "SMCI",
           "rank": 110,
-          "previousRank": 87,
-          "rankChange": -23,
-          "rankChangeLabel": "-23",
+          "previousRank": 110,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.495,
+          "quantScore": -0.491,
           "metrics": {
             "momentum5d": -12.026,
             "momentum20d": -29.083,
@@ -5688,9 +5688,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.942,
-            "participation": -0.315,
-            "volatility": 2.012,
+            "momentum": -1.937,
+            "participation": -0.32,
+            "volatility": 2.018,
             "gap": 0.021,
             "correlation": 0.473,
             "regimeFit": null
@@ -5699,9 +5699,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "NEE",
           "rank": 111,
-          "previousRank": 97,
-          "rankChange": -14,
-          "rankChangeLabel": "-14",
+          "previousRank": 111,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.534,
           "metrics": {
@@ -5718,8 +5718,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.67,
-            "participation": 0.145,
+            "momentum": -0.668,
+            "participation": 0.141,
             "volatility": -0.692,
             "gap": 0.55,
             "correlation": 0.37,
@@ -5729,9 +5729,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "C",
           "rank": 112,
-          "previousRank": 108,
-          "rankChange": -4,
-          "rankChangeLabel": "-4",
+          "previousRank": 112,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.568,
           "metrics": {
@@ -5748,8 +5748,8 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.791,
-            "participation": -0.131,
+            "momentum": -0.79,
+            "participation": -0.136,
             "volatility": -0.451,
             "gap": 0.303,
             "correlation": 0.494,
@@ -5759,9 +5759,9 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "KRE",
           "rank": 113,
-          "previousRank": 112,
-          "rankChange": -1,
-          "rankChangeLabel": "-1",
+          "previousRank": 113,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
           "quantScore": -0.589,
           "metrics": {
@@ -5778,9 +5778,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -0.652,
-            "participation": 0.034,
-            "volatility": -0.803,
+            "momentum": -0.651,
+            "participation": 0.03,
+            "volatility": -0.805,
             "gap": 0.149,
             "correlation": 0.411,
             "regimeFit": null
@@ -5793,7 +5793,7 @@ window.PORTFOLIO_DATA = {
           "rankChange": 0,
           "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.602,
+          "quantScore": -0.601,
           "metrics": {
             "momentum5d": -8.7,
             "momentum20d": -24.522,
@@ -5808,9 +5808,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.336,
-            "participation": -0.006,
-            "volatility": 0.319,
+            "momentum": -1.333,
+            "participation": -0.01,
+            "volatility": 0.32,
             "gap": 0.747,
             "correlation": 0.484,
             "regimeFit": null
@@ -5819,11 +5819,11 @@ window.PORTFOLIO_DATA = {
         {
           "symbol": "NOW",
           "rank": 115,
-          "previousRank": 113,
-          "rankChange": -2,
-          "rankChangeLabel": "-2",
+          "previousRank": 115,
+          "rankChange": 0,
+          "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.629,
+          "quantScore": -0.626,
           "metrics": {
             "momentum5d": -10.549,
             "momentum20d": -26.479,
@@ -5838,9 +5838,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.652,
+            "momentum": -1.648,
             "participation": 1.174,
-            "volatility": 0.465,
+            "volatility": 0.466,
             "gap": 0.457,
             "correlation": 0.51,
             "regimeFit": null
@@ -5853,7 +5853,7 @@ window.PORTFOLIO_DATA = {
           "rankChange": 0,
           "rankChangeLabel": "0",
           "status": "WATCH",
-          "quantScore": -0.694,
+          "quantScore": -0.691,
           "metrics": {
             "momentum5d": -14.971,
             "momentum20d": -10.662,
@@ -5868,9 +5868,9 @@ window.PORTFOLIO_DATA = {
           },
           "selectionReason": "Passed liquidity and correlation gates; below the 5 selection slots.",
           "factors": {
-            "momentum": -1.669,
-            "participation": -0.593,
-            "volatility": 0.908,
+            "momentum": -1.665,
+            "participation": -0.6,
+            "volatility": 0.912,
             "gap": 0.215,
             "correlation": 0.558,
             "regimeFit": null
