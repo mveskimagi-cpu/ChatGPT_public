@@ -21746,8 +21746,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 28281899362,
               "maxSelectedCorrelation": 0
             },
-            "outcomes": {},
-            "selectionPrice": 784.1400146484375
+            "outcomes": {
+              "h1": 0.218,
+              "h4": 3.356
+            },
+            "selectionPrice": 784.1400146484375,
+            "triggeredAt": "2026-12-16T20:30:00.000Z"
           },
           {
             "symbol": "ORCL",
@@ -21778,8 +21782,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 4827353499,
               "maxSelectedCorrelation": 0.429
             },
-            "outcomes": {},
-            "selectionPrice": 112.93000030517578
+            "outcomes": {
+              "h1": 0.382,
+              "h4": 4.189
+            },
+            "selectionPrice": 112.93000030517578,
+            "invalidatedAt": "2026-12-16T15:30:00.000Z"
           },
           {
             "symbol": "AVGO",
@@ -21810,8 +21818,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 11428636899,
               "maxSelectedCorrelation": 0.592
             },
-            "outcomes": {},
-            "selectionPrice": 358.57000732421875
+            "outcomes": {
+              "h1": 1.049,
+              "h4": 3.312
+            },
+            "selectionPrice": 358.57000732421875,
+            "triggeredAt": "2026-12-16T20:30:00.000Z"
           },
           {
             "symbol": "PANW",
@@ -21842,7 +21854,10 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 3824244794,
               "maxSelectedCorrelation": 0.267
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": 0.336,
+              "h4": 2.35
+            },
             "selectionPrice": 450.0199890136719
           },
           {
@@ -21874,13 +21889,16 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 2904685246,
               "maxSelectedCorrelation": 0.394
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": -0.766,
+              "h4": -0.318
+            },
             "selectionPrice": 166.35000610351562
           }
         ]
       }
     ],
-    "lastUpdatedAt": "2026-12-16T14:54:08.419Z"
+    "lastUpdatedAt": "2026-12-16T22:28:16.622Z"
   },
   "automationHealth": {
     "openai": {
