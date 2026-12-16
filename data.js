@@ -7,7 +7,7 @@ window.PORTFOLIO_DATA = {
     },
     "title": "€1000 Quant Challenge",
     "currency": "EUR",
-    "asOf": "2026-12-16 03:43 UTC",
+    "asOf": "2026-12-16 14:54 UTC",
     "lastTrade": "2026-10-06 16:57 UTC",
     "marketSource": "NVDA paper SELL: Google Finance last trade $230.55 at 2026-09-30 10:51:23 GMT-4 (17:51:23 Europe/Tallinn), after a $232.37 intraday high. EUR/USD 1.1358 USD per EUR from Investing.com real-time 1.1357/1.1359 bid/ask midpoint, raw time 11:04:37. See trade.execution and strategyState.latestReview.",
     "note": "Paper trading only — no real money is traded."
@@ -50,19 +50,19 @@ window.PORTFOLIO_DATA = {
   },
   "summary": {
     "initial": 1000,
-    "value": 821.95,
+    "value": 827.71,
     "cash": 448.57,
     "realized": -1.43,
-    "unrealized": -176.62,
-    "total": -178.05,
-    "totalPct": -17.8
+    "unrealized": -170.86,
+    "total": -172.29,
+    "totalPct": -17.23
   },
   "positions": [
     {
       "symbol": "ON",
       "qty": 2.6375123,
       "avgUsd": 85.34500122070312,
-      "lastUsd": 60.61000061035156,
+      "lastUsd": 63.540000915527344,
       "costEur": 200,
       "entryReason": "ON is the strongest supplied confirmed breakout candidate: fresh price $85.35 is above the $81.05 trigger, with positive 5-day (+9.5%) and 20-day (+10.2%) momentum, reported volume at 1.12x, comparatively moderate 10-day realized volatility (35%), and low selected correlation (0.27). Use reduced sizing because the broader regime remains mixed with fragile participation and tight-liquidity risks.",
       "openedAt": "2026-10-02T13:33:00.322Z",
@@ -74,17 +74,17 @@ window.PORTFOLIO_DATA = {
       "lastDecision": "HOLD",
       "lastDecisionReason": "ON is at $84.39, modestly below the $85.35 entry but still above the $81.05 breakout trigger and $79.11 invalidation. No supplied fresh participation or reversal evidence justifies adding, reducing, or exiting.",
       "setupId": "ON-20261002-daily-quant",
-      "value": 148.8,
-      "pnl": -51.2,
-      "pnlPct": -25.6,
-      "fxUsdPerEur": 1.0743446350097656,
-      "lastPriceAt": "2026-12-15T21:00:00.000Z"
+      "value": 156.53,
+      "pnl": -43.47,
+      "pnlPct": -21.74,
+      "fxUsdPerEur": 1.0706638097763062,
+      "lastPriceAt": "2026-12-16T14:54:10.000Z"
     },
     {
       "symbol": "MSTR",
       "qty": 1.02771459,
       "avgUsd": 163.6999969482422,
-      "lastUsd": 56.7599983215332,
+      "lastUsd": 53.83000183105469,
       "costEur": 150,
       "entryReason": "MSTR has a fresh confirmed 5-minute breakout above the $163.17 entry level: completed close was $163.53 with participation at 1.084x baseline, and the latest quote remains above trigger at $163.70. The daily selection data retain strong 20-day momentum (+29.9%) and above-baseline volume (1.55x). Size is reduced due to high realized volatility (57%), relatively high selected correlation (0.66), marginal participation confirmation, and the fragile broader-risk backdrop.",
       "openedAt": "2026-10-05T18:46:52.781Z",
@@ -110,17 +110,17 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-08T12:10:16.000Z",
-      "value": 54.3,
-      "pnl": -95.7,
-      "pnlPct": -63.8,
-      "fxUsdPerEur": 1.0743446350097656,
-      "lastPriceAt": "2026-12-15T21:00:00.000Z"
+      "value": 51.67,
+      "pnl": -98.33,
+      "pnlPct": -65.55,
+      "fxUsdPerEur": 1.0706638097763062,
+      "lastPriceAt": "2026-12-16T14:54:11.000Z"
     },
     {
       "symbol": "HPE",
       "qty": 1.59808207,
       "avgUsd": 70.51499938964844,
-      "lastUsd": 42.63999938964844,
+      "lastUsd": 43.84000015258789,
       "costEur": 100,
       "entryReason": "Initiate a reduced paper position in HPE. The required entry condition is explicitly met: a completed 5-minute close of $70.73 exceeded the $69.39 trigger with 1.631x participation versus the 12-bar baseline, and the latest quote of $70.60 remains above the trigger. HPE remains a constructive ranked momentum candidate (rank 4, 5-day momentum +9.1%, 20-day momentum +25.6%) with moderate selected-set correlation (0.343). The €100 size is deliberately reduced for tight liquidity, weak daily volume participation (0.745x), rank deterioration from 1 to 4, high realized volatility/ATR, price extension above the trigger, and unverified overlap with existing ON and MSTR exposure. The risk report approves the allocation with no veto. The MSTR target-level event does not justify action because $163.17 is its documented entry trigger, not an evidence-backed profit target.",
       "openedAt": "2026-10-06T15:29:44.132Z",
@@ -146,17 +146,17 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-09T12:15:49.745Z",
-      "value": 63.43,
-      "pnl": -36.57,
-      "pnlPct": -36.57,
-      "fxUsdPerEur": 1.0743446350097656,
-      "lastPriceAt": "2026-12-15T21:00:00.000Z"
+      "value": 65.44,
+      "pnl": -34.56,
+      "pnlPct": -34.56,
+      "fxUsdPerEur": 1.0706638097763062,
+      "lastPriceAt": "2026-12-16T14:54:10.000Z"
     },
     {
       "symbol": "SHOP",
       "qty": 0.68122656,
       "avgUsd": 165.2899932861328,
-      "lastUsd": 168.52000427246094,
+      "lastUsd": 165.8249969482422,
       "costEur": 100,
       "entryReason": "Initiate a reduced SHOP paper position. The documented entry rule is satisfied: the completed 5-minute close of $165.455 was above the $162.81 trigger with 1.132x participation, and the latest quote ($165.405) remains above the trigger. SHOP is rank 3 with positive 5-day and 20-day momentum (+11.2% and +9.8%), above-baseline daily volume (1.296x), high dollar liquidity, and low selected-set correlation (0.114). The €100 allocation is within cash, buy, and position limits and retains substantial cash. Existing MSTR and HPE target alerts are not profit-taking signals because their recorded targets duplicate entry triggers; neither has documented invalidation. ON has not met its new breakout rule. Reduced sizing is warranted because SHOP volatility is elevated, the portfolio already holds three short-horizon momentum positions, and the regime is neutral/range with tight liquidity.",
       "openedAt": "2026-10-06T16:57:00.973Z",
@@ -182,11 +182,11 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-09T12:15:49.745Z",
-      "value": 106.86,
-      "pnl": 6.86,
-      "pnlPct": 6.86,
-      "fxUsdPerEur": 1.0743446350097656,
-      "lastPriceAt": "2026-12-15T21:00:00.000Z"
+      "value": 105.51,
+      "pnl": 5.51,
+      "pnlPct": 5.51,
+      "fxUsdPerEur": 1.0706638097763062,
+      "lastPriceAt": "2026-12-16T14:54:11.000Z"
     }
   ],
   "trades": [
@@ -1011,8 +1011,8 @@ window.PORTFOLIO_DATA = {
       "value": 820.68
     },
     {
-      "date": "2026-12-16 03:43",
-      "value": 821.95
+      "date": "2026-12-16 14:54",
+      "value": 827.71
     }
   ],
   "strategyState": {
@@ -22539,7 +22539,19 @@ window.PORTFOLIO_DATA = {
               "requestCount": 0
             }
           },
-          "pending": {},
+          "pending": {
+            "d4b2ef84-703e-4db5-ac9a-cc69758222b0": {
+              "id": "d4b2ef84-703e-4db5-ac9a-cc69758222b0",
+              "role": "QUANT_MACRO",
+              "model": "gpt-6-luna",
+              "inputTokens": 2264,
+              "maxOutputTokens": 1600,
+              "maxMicroUsd": 1192,
+              "day": "2026-12-16",
+              "month": "2026-12",
+              "at": "2026-12-16T14:54:14.257Z"
+            }
+          },
           "recent": [
             {
               "id": "b9592ef7-9614-4e75-8bf1-8bb62c797457",
@@ -22636,18 +22648,17 @@ window.PORTFOLIO_DATA = {
       }
     },
     "monitor": {
-      "lastRunAt": "2026-12-16T03:43:04.839Z",
+      "lastRunAt": "2026-12-16T14:54:13.060Z",
       "status": "OK",
       "priceTimes": {
-        "ON": "2026-12-15T21:00:00.000Z",
-        "MSTR": "2026-12-15T21:00:00.000Z",
-        "HPE": "2026-12-15T21:00:00.000Z",
-        "SHOP": "2026-12-15T21:00:00.000Z"
+        "ON": "2026-12-16T14:54:10.000Z",
+        "MSTR": "2026-12-16T14:54:11.000Z",
+        "HPE": "2026-12-16T14:54:10.000Z",
+        "SHOP": "2026-12-16T14:54:11.000Z"
       },
-      "fxUsdPerEur": 1.0743446350097656,
-      "fxAt": "2026-12-16T03:42:43.000Z",
-      "decisionStatus": "IDLE",
-      "reason": "NO_FRESH_TRIGGER_QUOTES"
+      "fxUsdPerEur": 1.0706638097763062,
+      "fxAt": "2026-12-16T14:53:42.000Z",
+      "decisionStatus": "IDLE"
     }
   }
 };
