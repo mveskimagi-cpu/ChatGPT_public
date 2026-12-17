@@ -21990,7 +21990,8 @@ window.PORTFOLIO_DATA = {
               "h1": 0.032,
               "h4": 0.684
             },
-            "selectionPrice": 828.72998046875
+            "selectionPrice": 828.72998046875,
+            "triggeredAt": "2026-12-17T20:30:00.000Z"
           },
           {
             "symbol": "ORCL",
@@ -22096,12 +22097,13 @@ window.PORTFOLIO_DATA = {
               "h1": -0.032,
               "h4": 0.258
             },
-            "selectionPrice": 457.4939880371094
+            "selectionPrice": 457.4939880371094,
+            "triggeredAt": "2026-12-17T19:30:00.000Z"
           }
         ]
       }
     ],
-    "lastUpdatedAt": "2026-12-17T19:58:14.617Z"
+    "lastUpdatedAt": "2026-12-17T23:24:10.784Z"
   },
   "automationHealth": {
     "openai": {
