@@ -21951,7 +21951,10 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 985357767,
               "maxSelectedCorrelation": 0
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": -0.83,
+              "h4": -1.253
+            },
             "selectionPrice": 189.11000061035156
           },
           {
@@ -21983,7 +21986,10 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 31027299250,
               "maxSelectedCorrelation": 0.794
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": 0.032,
+              "h4": 0.684
+            },
             "selectionPrice": 828.72998046875
           },
           {
@@ -22015,8 +22021,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 5415115001,
               "maxSelectedCorrelation": 0.763
             },
-            "outcomes": {},
-            "selectionPrice": 117.83989715576172
+            "outcomes": {
+              "h1": 0.926,
+              "h4": 1.324
+            },
+            "selectionPrice": 117.83989715576172,
+            "triggeredAt": "2026-12-17T18:30:00.000Z"
           },
           {
             "symbol": "AVGO",
@@ -22047,7 +22057,10 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 13171792062,
               "maxSelectedCorrelation": 0.737
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": 1.034,
+              "h4": 0.987
+            },
             "selectionPrice": 380.93499755859375
           },
           {
@@ -22079,13 +22092,16 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 3333741855,
               "maxSelectedCorrelation": 0.35
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": -0.032,
+              "h4": 0.258
+            },
             "selectionPrice": 457.4939880371094
           }
         ]
       }
     ],
-    "lastUpdatedAt": "2026-12-17T15:33:04.089Z"
+    "lastUpdatedAt": "2026-12-17T19:58:14.617Z"
   },
   "automationHealth": {
     "openai": {
