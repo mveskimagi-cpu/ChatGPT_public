@@ -21342,7 +21342,8 @@ window.PORTFOLIO_DATA = {
               "d3": -0.753
             },
             "selectionPrice": 277.8999938964844,
-            "invalidatedAt": "2026-12-11T14:30:00.000Z"
+            "invalidatedAt": "2026-12-11T14:30:00.000Z",
+            "triggeredAt": "2026-12-18T15:30:00.000Z"
           }
         ]
       },
@@ -21970,7 +21971,8 @@ window.PORTFOLIO_DATA = {
             },
             "outcomes": {
               "h1": -0.83,
-              "h4": -1.253
+              "h4": -1.253,
+              "d1": 1.297
             },
             "selectionPrice": 189.11000061035156
           },
@@ -22005,7 +22007,8 @@ window.PORTFOLIO_DATA = {
             },
             "outcomes": {
               "h1": 0.032,
-              "h4": 0.684
+              "h4": 0.684,
+              "d1": -5.56
             },
             "selectionPrice": 828.72998046875,
             "triggeredAt": "2026-12-17T20:30:00.000Z",
@@ -22042,7 +22045,8 @@ window.PORTFOLIO_DATA = {
             },
             "outcomes": {
               "h1": 0.926,
-              "h4": 1.324
+              "h4": 1.324,
+              "d1": 0.737
             },
             "selectionPrice": 117.83989715576172,
             "triggeredAt": "2026-12-17T18:30:00.000Z"
@@ -22078,7 +22082,8 @@ window.PORTFOLIO_DATA = {
             },
             "outcomes": {
               "h1": 1.034,
-              "h4": 0.987
+              "h4": 0.987,
+              "d1": 2.922
             },
             "selectionPrice": 380.93499755859375,
             "triggeredAt": "2026-12-18T14:30:00.000Z"
@@ -22114,7 +22119,8 @@ window.PORTFOLIO_DATA = {
             },
             "outcomes": {
               "h1": -0.032,
-              "h4": 0.258
+              "h4": 0.258,
+              "d1": 6.538
             },
             "selectionPrice": 457.4939880371094,
             "triggeredAt": "2026-12-17T19:30:00.000Z"
@@ -22154,8 +22160,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 3542874592,
               "maxSelectedCorrelation": 0
             },
-            "outcomes": {},
-            "selectionPrice": 498.510009765625
+            "outcomes": {
+              "h1": -0.951,
+              "h4": -0.993
+            },
+            "selectionPrice": 498.510009765625,
+            "invalidatedAt": "2026-12-18T17:30:00.000Z"
           },
           {
             "symbol": "PLTR",
@@ -22186,7 +22196,10 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 3329008267,
               "maxSelectedCorrelation": 0.75
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": -0.42,
+              "h4": -0.354
+            },
             "selectionPrice": 204.2552947998047
           },
           {
@@ -22218,8 +22231,12 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 1030986004,
               "maxSelectedCorrelation": 0.649
             },
-            "outcomes": {},
-            "selectionPrice": 188.10000610351562
+            "outcomes": {
+              "h1": 0.157,
+              "h4": 0.219
+            },
+            "selectionPrice": 188.10000610351562,
+            "triggeredAt": "2026-12-18T16:30:00.000Z"
           },
           {
             "symbol": "DELL",
@@ -22250,7 +22267,10 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 2493130888,
               "maxSelectedCorrelation": 0.745
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": -0.339,
+              "h4": -0.044
+            },
             "selectionPrice": 349.44000244140625
           },
           {
@@ -22282,13 +22302,16 @@ window.PORTFOLIO_DATA = {
               "avgDollarVolume10d": 5326094172,
               "maxSelectedCorrelation": 0.696
             },
-            "outcomes": {},
+            "outcomes": {
+              "h1": -0.399,
+              "h4": 0.732
+            },
             "selectionPrice": 119.1500015258789
           }
         ]
       }
     ],
-    "lastUpdatedAt": "2026-12-18T15:32:42.219Z"
+    "lastUpdatedAt": "2026-12-18T20:03:08.207Z"
   },
   "automationHealth": {
     "openai": {
