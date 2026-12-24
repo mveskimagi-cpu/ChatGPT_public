@@ -23176,7 +23176,8 @@ window.PORTFOLIO_DATA = {
               "h1": -0.056,
               "h4": 2.236
             },
-            "selectionPrice": 26.71500015258789
+            "selectionPrice": 26.71500015258789,
+            "triggeredAt": "2026-12-23T20:30:00.000Z"
           },
           {
             "symbol": "RIVN",
@@ -23321,7 +23322,7 @@ window.PORTFOLIO_DATA = {
         ]
       }
     ],
-    "lastUpdatedAt": "2026-12-23T20:41:04.682Z"
+    "lastUpdatedAt": "2026-12-24T00:49:54.099Z"
   },
   "automationHealth": {
     "openai": {
