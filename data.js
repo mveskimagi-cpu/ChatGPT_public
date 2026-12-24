@@ -10217,7 +10217,8 @@ window.PORTFOLIO_DATA = {
               "d3": -1.679
             },
             "selectionPrice": 178.57000732421875,
-            "invalidatedAt": "2026-10-16T15:30:00.000Z"
+            "invalidatedAt": "2026-10-16T15:30:00.000Z",
+            "triggeredAt": "2026-12-24T14:30:00.000Z"
           },
           {
             "symbol": "MSTR",
@@ -11297,7 +11298,8 @@ window.PORTFOLIO_DATA = {
               "d3": -3.678
             },
             "selectionPrice": 177.61000061035156,
-            "invalidatedAt": "2026-10-21T18:30:00.000Z"
+            "invalidatedAt": "2026-10-21T18:30:00.000Z",
+            "triggeredAt": "2026-12-24T14:30:00.000Z"
           },
           {
             "symbol": "NOC",
@@ -22943,7 +22945,8 @@ window.PORTFOLIO_DATA = {
               "d1": -2.097
             },
             "selectionPrice": 350.989990234375,
-            "invalidatedAt": "2026-12-22T14:30:00.000Z"
+            "invalidatedAt": "2026-12-22T14:30:00.000Z",
+            "triggeredAt": "2026-12-24T14:30:00.000Z"
           }
         ]
       },
@@ -23095,7 +23098,8 @@ window.PORTFOLIO_DATA = {
               "h4": 2.282,
               "d1": 2.363
             },
-            "selectionPrice": 74.52999877929688
+            "selectionPrice": 74.52999877929688,
+            "triggeredAt": "2026-12-24T14:30:00.000Z"
           },
           {
             "symbol": "PANW",
@@ -23317,9 +23321,175 @@ window.PORTFOLIO_DATA = {
             "selectionPrice": 396.5
           }
         ]
+      },
+      {
+        "selectedAt": "2026-12-24T14:40:23.775Z",
+        "method": "v2: momentum + relative strength vs SPY + ATR + realized volatility + volume expansion + gap; minimum $50m 10d dollar-volume for equities; abs 10d correlation <= 0.80",
+        "setups": [
+          {
+            "symbol": "SHOP",
+            "quantScore": 1.656,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 185.87,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 179.6,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 9.663,
+              "momentum20d": 38.109,
+              "realizedVol10dAnnualized": 49.52,
+              "volumeRatio": 0.057,
+              "atrPct": 4.923,
+              "gapPct": 0.431,
+              "relativeStrength5dPct": 6.971,
+              "relativeStrength20dPct": 35.365,
+              "avgDollarVolume10d": 4735617759,
+              "maxSelectedCorrelation": 0
+            },
+            "outcomes": {},
+            "selectionPrice": 183.01499938964844
+          },
+          {
+            "symbol": "RIVN",
+            "quantScore": 1.573,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 13.53,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 12.84,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 11.548,
+              "momentum20d": 16.167,
+              "realizedVol10dAnnualized": 74.99,
+              "volumeRatio": 0.034,
+              "atrPct": 5.264,
+              "gapPct": 0.382,
+              "relativeStrength5dPct": 8.855,
+              "relativeStrength20dPct": 13.423,
+              "avgDollarVolume10d": 415636330,
+              "maxSelectedCorrelation": 0.524
+            },
+            "outcomes": {},
+            "selectionPrice": 13.199000358581543
+          },
+          {
+            "symbol": "SMCI",
+            "quantScore": 1.459,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 28.34,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 26.98,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 8.726,
+              "momentum20d": 22.281,
+              "realizedVol10dAnnualized": 71.29,
+              "volumeRatio": 0.056,
+              "atrPct": 5.511,
+              "gapPct": -0.474,
+              "relativeStrength5dPct": 6.034,
+              "relativeStrength20dPct": 19.537,
+              "avgDollarVolume10d": 735057125,
+              "maxSelectedCorrelation": 0.648
+            },
+            "outcomes": {},
+            "selectionPrice": 27.670000076293945
+          },
+          {
+            "symbol": "PANW",
+            "quantScore": 1.342,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 506.65,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 496.51,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 7.638,
+              "momentum20d": 42.095,
+              "realizedVol10dAnnualized": 29.18,
+              "volumeRatio": 0.043,
+              "atrPct": 4.366,
+              "gapPct": 0.314,
+              "relativeStrength5dPct": 4.945,
+              "relativeStrength20dPct": 39.351,
+              "avgDollarVolume10d": 3367665325,
+              "maxSelectedCorrelation": 0.574
+            },
+            "outcomes": {},
+            "selectionPrice": 501.4150085449219
+          },
+          {
+            "symbol": "HOOD",
+            "quantScore": 1.246,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 77.75,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 74.25,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 4.929,
+              "momentum20d": 15.765,
+              "realizedVol10dAnnualized": 66.45,
+              "volumeRatio": 0.192,
+              "atrPct": 4.694,
+              "gapPct": 4.488,
+              "relativeStrength5dPct": 2.236,
+              "relativeStrength20dPct": 13.021,
+              "avgDollarVolume10d": 1205136621,
+              "maxSelectedCorrelation": 0.721
+            },
+            "outcomes": {},
+            "selectionPrice": 76.11979675292969
+          }
+        ]
       }
     ],
-    "lastUpdatedAt": "2026-12-24T06:57:54.401Z"
+    "lastUpdatedAt": "2026-12-24T14:40:31.154Z"
   },
   "automationHealth": {
     "openai": {
