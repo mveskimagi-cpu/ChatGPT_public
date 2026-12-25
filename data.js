@@ -7,7 +7,7 @@ window.PORTFOLIO_DATA = {
     },
     "title": "€1000 Quant Challenge",
     "currency": "EUR",
-    "asOf": "2026-12-25 20:00 UTC",
+    "asOf": "2026-12-25 23:57 UTC",
     "lastTrade": "2026-10-06 16:57 UTC",
     "marketSource": "NVDA paper SELL: Google Finance last trade $230.55 at 2026-09-30 10:51:23 GMT-4 (17:51:23 Europe/Tallinn), after a $232.37 intraday high. EUR/USD 1.1358 USD per EUR from Investing.com real-time 1.1357/1.1359 bid/ask midpoint, raw time 11:04:37. See trade.execution and strategyState.latestReview.",
     "note": "Paper trading only — no real money is traded."
@@ -50,12 +50,12 @@ window.PORTFOLIO_DATA = {
   },
   "summary": {
     "initial": 1000,
-    "value": 870.72,
+    "value": 871.18,
     "cash": 448.57,
     "realized": -1.43,
-    "unrealized": -127.85,
-    "total": -129.28,
-    "totalPct": -12.93
+    "unrealized": -127.39,
+    "total": -128.82,
+    "totalPct": -12.88
   },
   "positions": [
     {
@@ -74,10 +74,10 @@ window.PORTFOLIO_DATA = {
       "lastDecision": "HOLD",
       "lastDecisionReason": "ON is at $84.39, modestly below the $85.35 entry but still above the $81.05 breakout trigger and $79.11 invalidation. No supplied fresh participation or reversal evidence justifies adding, reducing, or exiting.",
       "setupId": "ON-20261002-daily-quant",
-      "value": 168.9,
-      "pnl": -31.1,
-      "pnlPct": -15.55,
-      "fxUsdPerEur": 1.0715816020965576,
+      "value": 169.08,
+      "pnl": -30.92,
+      "pnlPct": -15.46,
+      "fxUsdPerEur": 1.0704345703125,
       "lastPriceAt": "2026-12-24T18:00:00.000Z"
     },
     {
@@ -110,10 +110,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-08T12:10:16.000Z",
-      "value": 62.53,
-      "pnl": -87.47,
-      "pnlPct": -58.31,
-      "fxUsdPerEur": 1.0715816020965576,
+      "value": 62.6,
+      "pnl": -87.4,
+      "pnlPct": -58.27,
+      "fxUsdPerEur": 1.0704345703125,
       "lastPriceAt": "2026-12-24T18:00:00.000Z"
     },
     {
@@ -146,10 +146,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-09T12:15:49.745Z",
-      "value": 76.18,
-      "pnl": -23.82,
-      "pnlPct": -23.82,
-      "fxUsdPerEur": 1.0715816020965576,
+      "value": 76.26,
+      "pnl": -23.74,
+      "pnlPct": -23.74,
+      "fxUsdPerEur": 1.0704345703125,
       "lastPriceAt": "2026-12-24T18:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-09T12:15:49.745Z",
-      "value": 114.55,
-      "pnl": 14.55,
-      "pnlPct": 14.55,
-      "fxUsdPerEur": 1.0715816020965576,
+      "value": 114.67,
+      "pnl": 14.67,
+      "pnlPct": 14.67,
+      "fxUsdPerEur": 1.0704345703125,
       "lastPriceAt": "2026-12-24T18:00:00.000Z"
     }
   ],
@@ -1047,8 +1047,8 @@ window.PORTFOLIO_DATA = {
       "value": 871.04
     },
     {
-      "date": "2026-12-25 20:00",
-      "value": 870.72
+      "date": "2026-12-25 23:57",
+      "value": 871.18
     }
   ],
   "strategyState": {
@@ -24592,7 +24592,7 @@ window.PORTFOLIO_DATA = {
       }
     },
     "monitor": {
-      "lastRunAt": "2026-12-25T20:00:48.759Z",
+      "lastRunAt": "2026-12-25T23:57:23.883Z",
       "status": "OK",
       "priceTimes": {
         "ON": "2026-12-24T18:00:00.000Z",
@@ -24600,8 +24600,8 @@ window.PORTFOLIO_DATA = {
         "HPE": "2026-12-24T18:00:00.000Z",
         "SHOP": "2026-12-24T18:00:00.000Z"
       },
-      "fxUsdPerEur": 1.0715816020965576,
-      "fxAt": "2026-12-25T07:49:10.000Z",
+      "fxUsdPerEur": 1.0704345703125,
+      "fxAt": "2026-12-25T22:29:10.000Z",
       "decisionStatus": "IDLE",
       "reason": "NO_FRESH_TRIGGER_QUOTES"
     }
