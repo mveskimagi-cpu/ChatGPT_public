@@ -23518,9 +23518,175 @@ window.PORTFOLIO_DATA = {
             "selectionPrice": 76.11979675292969
           }
         ]
+      },
+      {
+        "selectedAt": "2026-12-25T14:28:14.471Z",
+        "method": "v2: momentum + relative strength vs SPY + ATR + realized volatility + volume expansion + gap; minimum $50m 10d dollar-volume for equities; abs 10d correlation <= 0.80",
+        "setups": [
+          {
+            "symbol": "MSTR",
+            "quantScore": 1.821,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 67.81,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 63.99,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 12.075,
+              "momentum20d": -15.023,
+              "realizedVol10dAnnualized": 83.58,
+              "volumeRatio": 0.968,
+              "atrPct": 6.84,
+              "gapPct": 3.99,
+              "relativeStrength5dPct": 9.142,
+              "relativeStrength20dPct": -18.007,
+              "avgDollarVolume10d": 2230023761,
+              "maxSelectedCorrelation": 0
+            },
+            "outcomes": {},
+            "selectionPrice": 64.69999694824219
+          },
+          {
+            "symbol": "RIVN",
+            "quantScore": 1.546,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 13.49,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 12.81,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 11.252,
+              "momentum20d": 15.859,
+              "realizedVol10dAnnualized": 75.1,
+              "volumeRatio": 0.512,
+              "atrPct": 5.315,
+              "gapPct": 0.535,
+              "relativeStrength5dPct": 8.319,
+              "relativeStrength20dPct": 12.875,
+              "avgDollarVolume10d": 436173126,
+              "maxSelectedCorrelation": 0.342
+            },
+            "outcomes": {},
+            "selectionPrice": 13.109999656677246
+          },
+          {
+            "symbol": "HOOD",
+            "quantScore": 1.513,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 78.4,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 74.88,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 5.813,
+              "momentum20d": 16.74,
+              "realizedVol10dAnnualized": 66.35,
+              "volumeRatio": 0.897,
+              "atrPct": 4.685,
+              "gapPct": 4.488,
+              "relativeStrength5dPct": 2.88,
+              "relativeStrength20dPct": 13.756,
+              "avgDollarVolume10d": 1309388258,
+              "maxSelectedCorrelation": 0.682
+            },
+            "outcomes": {},
+            "selectionPrice": 76.33999633789062
+          },
+          {
+            "symbol": "SMCI",
+            "quantScore": 1.506,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 28.36,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 27,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 8.805,
+              "momentum20d": 22.37,
+              "realizedVol10dAnnualized": 71.26,
+              "volumeRatio": 0.491,
+              "atrPct": 5.667,
+              "gapPct": -0.365,
+              "relativeStrength5dPct": 5.872,
+              "relativeStrength20dPct": 19.385,
+              "avgDollarVolume10d": 772007388,
+              "maxSelectedCorrelation": 0.717
+            },
+            "outcomes": {},
+            "selectionPrice": 27.459999084472656
+          },
+          {
+            "symbol": "SHOP",
+            "quantScore": 1.318,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 183.11,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 176.87,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 8.018,
+              "momentum20d": 36.037,
+              "realizedVol10dAnnualized": 49.99,
+              "volumeRatio": 0.27,
+              "atrPct": 5.06,
+              "gapPct": 0.431,
+              "relativeStrength5dPct": 5.085,
+              "relativeStrength20dPct": 33.052,
+              "avgDollarVolume10d": 4748814907,
+              "maxSelectedCorrelation": 0.629
+            },
+            "outcomes": {},
+            "selectionPrice": 179.08779907226562
+          }
+        ]
       }
     ],
-    "lastUpdatedAt": "2026-12-25T06:49:33.975Z"
+    "lastUpdatedAt": "2026-12-25T14:28:22.269Z"
   },
   "automationHealth": {
     "openai": {
