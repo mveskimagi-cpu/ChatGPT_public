@@ -24513,9 +24513,9 @@ window.PORTFOLIO_DATA = {
       "code": "credit_balance_exhausted",
       "role": "QUANT_MACRO",
       "firstBlockedAt": "2026-10-06T18:09:06Z",
-      "lastFailedAt": "2026-12-28T20:22:09.386Z",
-      "nextProbeAt": "2026-12-29T02:22:09.386Z",
-      "failedProbes": 30,
+      "lastFailedAt": "2026-12-29T18:28:52.348Z",
+      "nextProbeAt": "2026-12-30T00:28:52.348Z",
+      "failedProbes": 31,
       "observedFailedRuns": 33,
       "initializedFromObservedError": true,
       "sourceRun": "https://github.com/mveskimagi-cpu/ChatGPT_public/actions/runs/37565300085",
@@ -25077,7 +25077,7 @@ window.PORTFOLIO_DATA = {
           "openingMicroUsd": 0,
           "spentMicroUsd": 0,
           "uncertainMicroUsd": 0,
-          "requestCount": 14,
+          "requestCount": 15,
           "inputTokens": 0,
           "outputTokens": 0,
           "cachedTokens": 0,
@@ -25226,22 +25226,10 @@ window.PORTFOLIO_DATA = {
             "2026-12-29": {
               "spentMicroUsd": 0,
               "uncertainMicroUsd": 0,
-              "requestCount": 0
+              "requestCount": 1
             }
           },
-          "pending": {
-            "b7839b53-c323-4012-8276-b7ec6c1487d1": {
-              "id": "b7839b53-c323-4012-8276-b7ec6c1487d1",
-              "role": "QUANT_MACRO",
-              "model": "gpt-6-luna",
-              "inputTokens": 2528,
-              "maxOutputTokens": 1600,
-              "maxMicroUsd": 1228,
-              "day": "2026-12-29",
-              "month": "2026-12",
-              "at": "2026-12-29T18:28:49.790Z"
-            }
-          },
+          "pending": {},
           "recent": [
             {
               "id": "b9592ef7-9614-4e75-8bf1-8bb62c797457",
@@ -25452,6 +25440,21 @@ window.PORTFOLIO_DATA = {
               "status": "METERED",
               "responseId": null,
               "usage": null
+            },
+            {
+              "id": "b7839b53-c323-4012-8276-b7ec6c1487d1",
+              "role": "QUANT_MACRO",
+              "model": "gpt-6-luna",
+              "inputTokens": 2528,
+              "maxOutputTokens": 1600,
+              "maxMicroUsd": 1228,
+              "day": "2026-12-29",
+              "month": "2026-12",
+              "at": "2026-12-29T18:28:49.790Z",
+              "chargeMicroUsd": 0,
+              "status": "METERED",
+              "responseId": null,
+              "usage": null
             }
           ]
         }
@@ -25468,7 +25471,8 @@ window.PORTFOLIO_DATA = {
       },
       "fxUsdPerEur": 1.06326425075531,
       "fxAt": "2026-12-29T18:28:41.000Z",
-      "decisionStatus": "IDLE"
+      "decisionStatus": "BLOCKED_QUOTA",
+      "reason": "OPENAI_QUOTA_BLOCKED"
     }
   }
 };
