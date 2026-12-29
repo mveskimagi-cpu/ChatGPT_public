@@ -23368,7 +23368,8 @@ window.PORTFOLIO_DATA = {
               "d1": 1.161,
               "d3": 0.748
             },
-            "selectionPrice": 396.5
+            "selectionPrice": 396.5,
+            "triggeredAt": "2026-12-28T20:30:00.000Z"
           }
         ]
       },
@@ -24314,7 +24315,7 @@ window.PORTFOLIO_DATA = {
         ]
       }
     ],
-    "lastUpdatedAt": "2026-12-28T20:22:01.973Z"
+    "lastUpdatedAt": "2026-12-29T03:07:09.187Z"
   },
   "automationHealth": {
     "openai": {
