@@ -24522,9 +24522,175 @@ window.PORTFOLIO_DATA = {
             "selectionPrice": 400
           }
         ]
+      },
+      {
+        "selectedAt": "2026-12-30T12:17:26.060Z",
+        "method": "v2: momentum + relative strength vs SPY + ATR + realized volatility + volume expansion + gap; minimum $50m 10d dollar-volume for equities; abs 10d correlation <= 0.80",
+        "setups": [
+          {
+            "symbol": "PANW",
+            "quantScore": 1.384,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 511.77,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 503.65,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 2.929,
+              "momentum20d": 38.431,
+              "realizedVol10dAnnualized": 23.05,
+              "volumeRatio": 1.098,
+              "atrPct": 3.92,
+              "gapPct": 0.568,
+              "relativeStrength5dPct": 2.275,
+              "relativeStrength20dPct": 37.34,
+              "avgDollarVolume10d": 3264737712,
+              "maxSelectedCorrelation": 0
+            },
+            "outcomes": {},
+            "selectionPrice": 507.7099914550781
+          },
+          {
+            "symbol": "MSTR",
+            "quantScore": 1.131,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 64.31,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 60.91,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 7.986,
+              "momentum20d": -23.291,
+              "realizedVol10dAnnualized": 78.23,
+              "volumeRatio": 0.779,
+              "atrPct": 7.096,
+              "gapPct": -0.456,
+              "relativeStrength5dPct": 7.331,
+              "relativeStrength20dPct": -24.382,
+              "avgDollarVolume10d": 2109686545,
+              "maxSelectedCorrelation": 0.181
+            },
+            "outcomes": {},
+            "selectionPrice": 62.61000061035156
+          },
+          {
+            "symbol": "CSCO",
+            "quantScore": 1.081,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 136.3,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 133.6,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 2.624,
+              "momentum20d": 39.066,
+              "realizedVol10dAnnualized": 28.89,
+              "volumeRatio": 0.759,
+              "atrPct": 3.242,
+              "gapPct": -0.257,
+              "relativeStrength5dPct": 1.969,
+              "relativeStrength20dPct": 37.975,
+              "avgDollarVolume10d": 4702867046,
+              "maxSelectedCorrelation": 0.724
+            },
+            "outcomes": {},
+            "selectionPrice": 134.9499969482422
+          },
+          {
+            "symbol": "DELL",
+            "quantScore": 0.791,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 364.44,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 349.92,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 0.422,
+              "momentum20d": 12.689,
+              "realizedVol10dAnnualized": 58.66,
+              "volumeRatio": 0.797,
+              "atrPct": 5.578,
+              "gapPct": 0.176,
+              "relativeStrength5dPct": -0.233,
+              "relativeStrength20dPct": 11.598,
+              "avgDollarVolume10d": 1954535353,
+              "maxSelectedCorrelation": 0.567
+            },
+            "outcomes": {},
+            "selectionPrice": 357.17999267578125
+          },
+          {
+            "symbol": "SHOP",
+            "quantScore": 0.771,
+            "entryPrice": null,
+            "entryRule": {
+              "operator": "ABOVE",
+              "level": 179.19,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1,
+              "requireParticipation": true
+            },
+            "invalidationRule": {
+              "operator": "BELOW",
+              "level": 175.37,
+              "timeframeMinutes": 5,
+              "requiredCloses": 1
+            },
+            "metrics": {
+              "momentum5d": 2.09,
+              "momentum20d": 25.039,
+              "realizedVol10dAnnualized": 31.13,
+              "volumeRatio": 0.379,
+              "atrPct": 4.834,
+              "gapPct": -0.354,
+              "relativeStrength5dPct": 1.436,
+              "relativeStrength20dPct": 23.947,
+              "avgDollarVolume10d": 3027516907,
+              "maxSelectedCorrelation": 0.295
+            },
+            "outcomes": {},
+            "selectionPrice": 177.27999877929688
+          }
+        ]
       }
     ],
-    "lastUpdatedAt": "2026-12-30T04:35:41.603Z"
+    "lastUpdatedAt": "2026-12-30T12:17:34.550Z"
   },
   "automationHealth": {
     "openai": {
