@@ -7,7 +7,7 @@ window.PORTFOLIO_DATA = {
     },
     "title": "€1000 Quant Challenge",
     "currency": "EUR",
-    "asOf": "2026-12-31 21:34 UTC",
+    "asOf": "2027-01-01 09:43 UTC",
     "lastTrade": "2026-10-06 16:57 UTC",
     "marketSource": "NVDA paper SELL: Google Finance last trade $230.55 at 2026-09-30 10:51:23 GMT-4 (17:51:23 Europe/Tallinn), after a $232.37 intraday high. EUR/USD 1.1358 USD per EUR from Investing.com real-time 1.1357/1.1359 bid/ask midpoint, raw time 11:04:37. See trade.execution and strategyState.latestReview.",
     "note": "Paper trading only — no real money is traded."
@@ -50,12 +50,12 @@ window.PORTFOLIO_DATA = {
   },
   "summary": {
     "initial": 1000,
-    "value": 859.82,
+    "value": 859.48,
     "cash": 448.57,
     "realized": -1.43,
-    "unrealized": -138.75,
-    "total": -140.18,
-    "totalPct": -14.02
+    "unrealized": -139.09,
+    "total": -140.52,
+    "totalPct": -14.05
   },
   "positions": [
     {
@@ -74,10 +74,10 @@ window.PORTFOLIO_DATA = {
       "lastDecision": "HOLD",
       "lastDecisionReason": "ON is at $84.39, modestly below the $85.35 entry but still above the $81.05 breakout trigger and $79.11 invalidation. No supplied fresh participation or reversal evidence justifies adding, reducing, or exiting.",
       "setupId": "ON-20261002-daily-quant",
-      "value": 163.76,
-      "pnl": -36.24,
-      "pnlPct": -18.12,
-      "fxUsdPerEur": 1.0542962551116943,
+      "value": 163.62,
+      "pnl": -36.38,
+      "pnlPct": -18.19,
+      "fxUsdPerEur": 1.0551862716674805,
       "lastPriceAt": "2026-12-31T21:00:00.000Z"
     },
     {
@@ -110,10 +110,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-08T12:10:16.000Z",
-      "value": 62.48,
-      "pnl": -87.52,
-      "pnlPct": -58.34,
-      "fxUsdPerEur": 1.0542962551116943,
+      "value": 62.43,
+      "pnl": -87.57,
+      "pnlPct": -58.38,
+      "fxUsdPerEur": 1.0551862716674805,
       "lastPriceAt": "2026-12-31T21:00:00.000Z"
     },
     {
@@ -146,10 +146,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-09T12:15:49.745Z",
-      "value": 73.8,
-      "pnl": -26.2,
-      "pnlPct": -26.2,
-      "fxUsdPerEur": 1.0542962551116943,
+      "value": 73.74,
+      "pnl": -26.26,
+      "pnlPct": -26.26,
+      "fxUsdPerEur": 1.0551862716674805,
       "lastPriceAt": "2026-12-31T21:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@ window.PORTFOLIO_DATA = {
         "requiredCloses": 1
       },
       "setupExpiresAt": "2026-10-09T12:15:49.745Z",
-      "value": 111.21,
-      "pnl": 11.21,
-      "pnlPct": 11.21,
-      "fxUsdPerEur": 1.0542962551116943,
+      "value": 111.11,
+      "pnl": 11.11,
+      "pnlPct": 11.11,
+      "fxUsdPerEur": 1.0551862716674805,
       "lastPriceAt": "2026-12-31T21:00:00.000Z"
     }
   ],
@@ -1073,6 +1073,10 @@ window.PORTFOLIO_DATA = {
     {
       "date": "2026-12-31 21:34",
       "value": 859.82
+    },
+    {
+      "date": "2027-01-01 09:43",
+      "value": 859.48
     }
   ],
   "strategyState": {
@@ -25937,11 +25941,30 @@ window.PORTFOLIO_DATA = {
               "usage": null
             }
           ]
+        },
+        "2027-01": {
+          "openingMicroUsd": 0,
+          "spentMicroUsd": 0,
+          "uncertainMicroUsd": 0,
+          "requestCount": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "days": {
+            "2027-01-01": {
+              "spentMicroUsd": 0,
+              "uncertainMicroUsd": 0,
+              "requestCount": 0
+            }
+          },
+          "pending": {},
+          "recent": []
         }
       }
     },
     "monitor": {
-      "lastRunAt": "2026-12-31T21:34:04.691Z",
+      "lastRunAt": "2027-01-01T09:43:21.853Z",
       "status": "OK",
       "priceTimes": {
         "ON": "2026-12-31T21:00:00.000Z",
@@ -25949,10 +25972,10 @@ window.PORTFOLIO_DATA = {
         "HPE": "2026-12-31T21:00:00.000Z",
         "SHOP": "2026-12-31T21:00:00.000Z"
       },
-      "fxUsdPerEur": 1.0542962551116943,
-      "fxAt": "2026-12-31T21:33:43.000Z",
-      "decisionStatus": "BLOCKED_QUOTA",
-      "reason": "OPENAI_QUOTA_BLOCKED"
+      "fxUsdPerEur": 1.0551862716674805,
+      "fxAt": "2027-01-01T04:29:45.000Z",
+      "decisionStatus": "IDLE",
+      "reason": "NO_FRESH_TRIGGER_QUOTES"
     }
   }
 };
